@@ -7,6 +7,7 @@
 ### UK Pension Planner
 - [Overview](UKPensionPlanner)
 - [User Guide](UKPensionPlanner-User-Guide)
+- [Release Notes](UKPensionPlanner-Release-Notes)
 - [Privacy Policy](UKPensionPlanner-Privacy-Policy)
 
 ---
