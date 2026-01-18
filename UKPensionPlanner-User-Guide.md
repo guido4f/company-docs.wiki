@@ -8,9 +8,10 @@ A comprehensive guide to using the UK Pension Planner mobile app for retirement 
 2. [Operating Modes](#operating-modes)
 3. [Crystallisation Strategies](#crystallisation-strategies)
 4. [Drawdown Strategies](#drawdown-strategies)
-5. [Configuration Guide](#configuration-guide)
-6. [How to Use](#how-to-use)
-7. [Glossary](#glossary)
+5. [App Screenshots](#app-screenshots)
+6. [Configuration Guide](#configuration-guide)
+7. [How to Use](#how-to-use)
+8. [Glossary](#glossary)
 
 ---
 
@@ -295,29 +296,69 @@ Drawdown strategies determine the order and method of accessing your various pot
 
 ---
 
+## App Screenshots
+
+The app features a clean, simplified interface designed for ease of use.
+
+### Configure Screen - Person Details
+
+![Person Configuration](assets/Screenshot_20260118-212116_UK%20Pension%20Planner.jpg)
+
+The main configuration screen lets you set up each person's details including name, date of birth, pension pot, salary, and savings balances. Toggle between "% of Salary" and "Fixed £" for pension contributions.
+
+### Growth Rate Source
+
+![Growth Rate Selector](assets/Screenshot_20260118-212137_UK%20Pension%20Planner.jpg)
+
+Choose growth rates based on real market indices (MSCI World, All-World, FTSE 100, FTSE 250) with different time period options, or set custom rates.
+
+### Income Requirements & Depletion Settings
+
+![Income Requirements](assets/Screenshot_20260118-212151_UK%20Pension%20Planner.jpg)
+
+Configure your target depletion age and phased income ratios. The collapsible sections keep the interface clean while providing access to Financial Assumptions and Mortgage settings.
+
+### Mortgage Configuration
+
+![Mortgage Configuration](assets/Screenshot_20260118-212210_UK%20Pension%20Planner.jpg)
+
+Add multiple mortgage parts with principal balance, interest rate, term, and payoff settings. The app calculates total balance and end year automatically.
+
+### Results & Charts
+
+![Results Charts](assets/Screenshot_20260118-212314_UK%20Pension%20Planner.jpg)
+
+View your simulation results with interactive charts showing Balance Over Time, Income Sources breakdown, and Tax Paid projections.
+
+---
+
 ## Configuration Guide
 
 ### Person Configuration
 
-Each person in the household can be configured with:
+The simplified person configuration screen includes:
+
+![Person Configuration](assets/Screenshot_20260118-212116_UK%20Pension%20Planner.jpg)
 
 #### Basic Details
 | Field | Description | Example |
 |-------|-------------|---------|
-| Name | Identifier for the person | "James" |
-| Birth Date | Date of birth (YYYY-MM-DD) | "1970-06-15" |
-| Retirement Date | When you stop working | "2030-07-01" |
-| Retirement Age | Legacy: age when income needs start | 60 |
-| Pension Access Age | Minimum age to access DC pension (may differ from retirement) | 55 |
-| State Pension Age | Age when state pension begins | 67 |
+| Name | Identifier for the person | "Person1" |
+| Date of Birth | Date of birth (YYYY-MM-DD) | "2003-01-01" |
+| Stop Working Date | When you stop working | Select date |
 
-#### Assets
+#### Assets & Income
 | Field | Description | Example |
 |-------|-------------|---------|
-| Tax-Free Savings (ISA) | Current ISA balance | £150,000 |
-| Pension | Uncrystallised DC pension pot | £500,000 |
-| LISA | Lifetime ISA balance (accessible from age 60) | £30,000 |
-| ISA Annual Limit | Annual ISA contribution limit | £20,000 |
+| Pension Pot | Uncrystallised DC pension pot | £0 |
+| Annual Salary (While Working) | Current annual salary | £20,000 |
+| ISA Balance | Current ISA balance | £40,000 |
+| LISA Balance | Lifetime ISA balance | £0 |
+
+#### Pension Contributions
+Toggle between two modes:
+- **% of Salary**: Set your rate and employer rate as percentages (e.g., 5% / 3%)
+- **Fixed £**: Set fixed annual contribution amounts
 
 #### Defined Benefit (DB) Pension
 | Field | Description | Example |
@@ -515,14 +556,30 @@ Test different growth scenarios:
 
 ### Getting Started
 
-1. **Add People**: Configure yourself (and partner if applicable) in the People section
-2. **Enter Assets**: Input current pension pots, ISA balances, and any DB pensions
-3. **Set Income Needs**: Define your monthly income requirements
-4. **Configure Dates**: Set retirement date/age and simulation parameters
+The app features a streamlined configuration flow:
+
+1. **Configure People**: Tap "+ Add Person" or expand an existing person to enter:
+   - Name and Date of Birth
+   - Pension Pot balance
+   - Annual Salary (while working)
+   - Stop Working Date
+   - Pension contribution rates (% of salary or fixed amounts)
+   - ISA and LISA balances
+
+2. **Set Income Requirements**: Expand the Income Requirements section to configure:
+   - Target Depletion Age (when funds should be depleted)
+   - Phased Income Ratio (e.g., 5:3 for higher income before state pension)
+   - Transition Age (typically 67 when state pension starts)
+
+3. **Configure Financial Assumptions**: Expand to set growth rates, inflation assumptions, or select from market indices (MSCI World, FTSE 100, etc.)
+
+4. **Add Mortgage** (optional): Configure mortgage details including principal, interest rate, term, and payoff settings
+
+5. **Run Simulation**: Tap the "Run Simulation" button to see results, or use the "Wizard" for guided setup
 
 ### Running a Simulation
 
-1. **Choose Operating Mode**:
+1. **Choose Operating Mode** (shown at top of Configure screen):
    - Fixed Income: See how long funds last
    - Depletion: Find sustainable income to target age
    - Pension Only: Deplete pensions, preserve ISAs
@@ -537,7 +594,16 @@ Test different growth scenarios:
 
 ### Understanding Results
 
+![Results Charts](assets/Screenshot_20260118-212314_UK%20Pension%20Planner.jpg)
+
 #### Results Tab
+The Results tab shows interactive charts:
+
+- **Balance Over Time**: Line chart showing Total, Pension, ISA, and LISA balances from start to end age
+- **Income Sources**: Stacked bar chart showing income breakdown by source (Work, State Pension, DB Pension, ISA/LISA withdrawals, Pension tax-free, Pension taxable) with required income line
+- **Tax Paid**: Bar chart showing annual tax payments
+
+Summary information includes:
 - **Best Strategy**: The optimal combination of crystallisation and drawdown strategies
 - **Depletion Year/Age**: When funds run out (Fixed Income mode)
 - **Sustainable Income**: Maximum monthly income (Depletion mode)

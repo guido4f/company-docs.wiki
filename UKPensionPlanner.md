@@ -121,6 +121,17 @@ Before making significant financial decisions, **please consult a qualified fina
 
 A good financial adviser is worth their fee many times over. This app might help you have a more informed conversation with them, but it's no substitute for professional guidance.
 
+## App Interface
+
+The app features a clean, intuitive interface designed for ease of use:
+
+![Configure Screen](assets/Screenshot_20260118-212116_UK%20Pension%20Planner.jpg)
+
+- **Configure tab**: Set up people, income requirements, financial assumptions, and mortgages
+- **Results tab**: View simulation outcomes with interactive charts
+- **Analysis tab**: Dive deep into year-by-year breakdowns
+- **Reports tab**: Compare strategies and run sensitivity analysis
+
 ## How to Use This App
 
 ### For Young Savers (20s-30s)
