@@ -12,6 +12,8 @@ So I built this app. Not as a financial product, but as a **conversation starter
 
 Here's the thing about compound growth that's hard to grasp until you see it:
 
+![Balance Over Time](assets/balance-chart-20260124-annotated.jpg)
+
 **£200/month starting at age 25** could grow to approximately **£500,000** by age 65 (assuming 5% growth).
 
 **£200/month starting at age 35** might only reach approximately **£250,000** by age 65.
@@ -47,6 +49,8 @@ This app lets you play with these numbers yourself. Change the assumptions. See 
 
 This app helps you explore questions like:
 
+![Tax Paid](assets/tax-chart-20260124-annotated.jpg)
+
 - *"How much do I need to save each month to retire comfortably?"*
 - *"What difference does starting 5 years earlier actually make?"*
 - *"Should I prioritise pension or ISA?"*
@@ -75,6 +79,8 @@ Everything else—the tax strategies, the crystallisation options, the drawdown 
 | **DB Pension** | Guaranteed income (if you're lucky enough to have one) |
 
 ### The Levers You Can Pull
+
+![Income Sources](assets/income-chart-20260124-annotated.jpg)
 
 - **Save more** — Even small increases compound significantly
 - **Start earlier** — Time is your greatest asset
@@ -138,25 +144,6 @@ The app features a clean, intuitive interface designed for ease of use:
 ![Configure – Inheritance](assets/config-inheritance-20260124-annotated.jpg)
 ![Configure – GIA & ISA Limit](assets/config-person-gia-20260124-annotated.jpg)
 
-## What You’ll See
-
-These charts help make the trade-offs visible at a glance:
-
-![Balance Over Time](assets/balance-chart-20260124-annotated.jpg)
-
-Tracks how your total portfolio rises and falls across retirement.
-
-![Income Sources](assets/income-chart-20260124-annotated.jpg)
-
-Shows the mix of work, pensions, and savings income over time.
-
-![Tax Paid](assets/tax-chart-20260124-annotated.jpg)
-
-Highlights the tax impact of different withdrawal years.
-
-![Sensitivity Grid](assets/analysis-grid-chart-20260124-annotated.jpg)
-
-Quickly compares outcomes across different growth assumptions.
 
 ![Reports – Format + Preview](assets/reports-20260124-annotated.jpg)
 ![About – Disclaimer](assets/about-20260124-annotated.jpg)

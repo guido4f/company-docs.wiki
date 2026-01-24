@@ -1,14 +1,14 @@
 ## Navigation
 
-**[Home](Home)**
+**[Home](Home.md)**
 
 ---
 
 ### UK Pension Planner
-- [Overview](UKPensionPlanner)
-- [User Guide](UKPensionPlanner-User-Guide)
-- [Release Notes](UKPensionPlanner-Release-Notes)
-- [Privacy Policy](UKPensionPlanner-Privacy-Policy)
+- [Overview](../index.md)
+- [User Guide](../user-guide.md)
+- [Release Notes](../release-notes.md)
+- [Privacy Policy](../privacy-policy.md)
 
 ---
 
