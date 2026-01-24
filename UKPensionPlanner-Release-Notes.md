@@ -1,8 +1,8 @@
-# UK Pension Planner - Initial Public Release
+# UK Pension Forecast - Initial Public Release
 
-## Introducing UK Pension Planner
+## Introducing UK Pension Forecast
 
-We're excited to announce the first public release of UK Pension Planner - a free mobile app designed to help UK residents understand and plan their retirement.
+We're excited to announce the first public release of UK Pension Forecast - a free mobile app designed to help UK residents understand and plan their retirement.
 
 Whether you're just starting to think about pensions or you're approaching retirement, this app helps you explore different scenarios and understand how your savings decisions today affect your future.
 
@@ -118,7 +118,7 @@ The app automatically tests multiple withdrawal strategies and recommends the be
 
 ### This Is Not Financial Advice
 
-UK Pension Planner is an educational tool, not a regulated financial product. The projections are based on assumptions that may not reflect reality:
+UK Pension Forecast is an educational tool, not a regulated financial product. The projections are based on assumptions that may not reflect reality:
 
 - Investment returns are not guaranteed
 - Tax rules change frequently
@@ -133,18 +133,18 @@ Before making significant financial decisions, please consult a qualified, regul
 
 - All your data stays on your device
 - No account required
-- No data sent to servers (except anonymous crash reports)
-- See our full [Privacy Policy](https://github.com/guido4f/company-docs/wiki/UKPensionPlanner-Privacy-Policy)
+- No data sent to servers (ads are served via AdMob)
+- See our full [Privacy Policy](privacy-policy.md)
 
 ---
 
 ## Documentation
 
-Full documentation is available on our wiki:
+Full documentation is available in this repo:
 
-- [Welcome & Overview](https://github.com/guido4f/company-docs/wiki/UKPensionPlanner)
-- [User Guide](https://github.com/guido4f/company-docs/wiki/UKPensionPlanner-User-Guide)
-- [Privacy Policy](https://github.com/guido4f/company-docs/wiki/UKPensionPlanner-Privacy-Policy)
+- [Welcome & Overview](index.md)
+- [User Guide](user-guide.md)
+- [Privacy Policy](privacy-policy.md)
 
 ---
 
@@ -156,7 +156,7 @@ We'd love to hear from you! If you have suggestions, find bugs, or just want to 
 
 ## Thank You
 
-Thank you for trying UK Pension Planner. We hope it helps you and your family make better decisions about saving for the future.
+Thank you for trying UK Pension Forecast. We hope it helps you and your family make better decisions about saving for the future.
 
 *The best time to start saving for retirement was 20 years ago. The second best time is today.*
 

@@ -1,7 +1,7 @@
 # Privacy Policy
 Effective date: 2026-01-14
 
-This Privacy Policy explains how the Mobile Pension Forecaster app (the "App") handles data. If you have questions, contact [support email].
+This Privacy Policy explains how the UK Pension Forecast app (the "App") handles data. If you have questions, contact [support email].
 
 ## Overview
 - The App runs pension calculations locally on your device.
@@ -59,4 +59,4 @@ We may update this policy from time to time. We will update the effective date a
 
 ---
 
-[← Back to UK Pension Planner](UKPensionPlanner) | [Home](Home)
+[← Back to UK Pension Forecast](index.md) | [Home](wiki/Home.md)

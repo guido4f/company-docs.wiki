@@ -1,6 +1,6 @@
-# UK Pension Planner - User Guide
+# UK Pension Forecast - User Guide
 
-A comprehensive guide to using the UK Pension Planner mobile app for retirement planning and pension drawdown forecasting.
+A comprehensive guide to using the UK Pension Forecast mobile app for retirement planning and pension drawdown forecasting.
 
 ## Table of Contents
 
@@ -17,7 +17,7 @@ A comprehensive guide to using the UK Pension Planner mobile app for retirement 
 
 ## Overview
 
-UK Pension Planner is a mobile application designed to help UK residents plan their retirement by forecasting pension drawdown scenarios. The app simulates various strategies for withdrawing from pensions and ISAs while minimising tax and maximising income sustainability.
+UK Pension Forecast is a mobile application designed to help UK residents plan their retirement by forecasting pension drawdown scenarios. The app simulates various strategies for withdrawing from pensions and ISAs while minimising tax and maximising income sustainability.
 
 ### Key Features
 
@@ -27,6 +27,10 @@ UK Pension Planner is a mobile application designed to help UK residents plan th
 - **Mortgage integration**: Account for mortgage payments and payoff strategies
 - **Sensitivity analysis**: Test different growth rate assumptions
 - **Year-by-year forecasting**: See detailed projections of income, tax, and balances
+- **Inheritance scenarios**: Model one-off inheritance events with IHT impacts
+- **General savings (GIA)**: Track taxable investments alongside ISA/LISA
+- **Exports**: PDF, CSV, ZIP bundles, and JSON previews
+- **Wizard + simple/detailed views**: Guided setup and streamlined configuration
 
 ---
 
@@ -302,33 +306,48 @@ The app features a clean, simplified interface designed for ease of use.
 
 ### Configure Screen - Person Details
 
-![Person Configuration](assets/Screenshot_20260118-212116_UK%20Pension%20Planner.jpg)
+![Person Configuration](assets/config-person-20260124-annotated.jpg)
 
 The main configuration screen lets you set up each person's details including name, date of birth, pension pot, salary, and savings balances. Toggle between "% of Salary" and "Fixed £" for pension contributions.
 
 ### Growth Rate Source
 
-![Growth Rate Selector](assets/Screenshot_20260118-212137_UK%20Pension%20Planner.jpg)
+![Growth Rate Selector](assets/analysis-ranges-20260124-annotated.jpg)
 
 Choose growth rates based on real market indices (MSCI World, All-World, FTSE 100, FTSE 250) with different time period options, or set custom rates.
 
 ### Income Requirements & Depletion Settings
 
-![Income Requirements](assets/Screenshot_20260118-212151_UK%20Pension%20Planner.jpg)
+![Income Requirements](assets/config-income-20260124-annotated.jpg)
 
 Configure your target depletion age and phased income ratios. The collapsible sections keep the interface clean while providing access to Financial Assumptions and Mortgage settings.
 
 ### Mortgage Configuration
 
-![Mortgage Configuration](assets/Screenshot_20260118-212210_UK%20Pension%20Planner.jpg)
+![Mortgage Configuration](assets/config-inheritance-20260124-annotated.jpg)
 
 Add multiple mortgage parts with principal balance, interest rate, term, and payoff settings. The app calculates total balance and end year automatically.
 
 ### Results & Charts
 
-![Results Charts](assets/Screenshot_20260118-212314_UK%20Pension%20Planner.jpg)
+![Results Charts](assets/results-balance-20260124-annotated.jpg)
 
 View your simulation results with interactive charts showing Balance Over Time, Income Sources breakdown, and Tax Paid projections.
+
+### Additional Screens (TODO)
+
+![Analysis – Sensitivity Grid](assets/analysis-grid-20260124-annotated.jpg)
+![Analysis – Quick Analysis](assets/analysis-quick-20260124-annotated.jpg)
+![Results – Export Menu](assets/results-export-menu-20260124-annotated.jpg)
+![Results – Year-by-Year (Future)](assets/results-yearly-future-20260124-annotated.jpg)
+![Results – Year-by-Year (Today/Future)](assets/results-yearly-today-future-20260124-annotated.jpg)
+![Configure – Inheritance](assets/config-inheritance-20260124-annotated.jpg)
+![Configure – GIA & ISA Limit](assets/config-person-gia-20260124-annotated.jpg)
+
+![Analysis – Empty State](assets/analysis-empty-20260124-annotated.jpg)
+![Reports – Format + Preview](assets/reports-20260124-annotated.jpg)
+![About – Disclaimer](assets/about-20260124-annotated.jpg)
+![Wizard – Welcome](assets/wizard-20260124-annotated.jpg)
 
 ---
 
@@ -338,7 +357,7 @@ View your simulation results with interactive charts showing Balance Over Time, 
 
 The simplified person configuration screen includes:
 
-![Person Configuration](assets/Screenshot_20260118-212116_UK%20Pension%20Planner.jpg)
+![Person Configuration](assets/config-person-20260124-annotated.jpg)
 
 #### Basic Details
 | Field | Description | Example |
@@ -354,6 +373,9 @@ The simplified person configuration screen includes:
 | Annual Salary (While Working) | Current annual salary | £20,000 |
 | ISA Balance | Current ISA balance | £40,000 |
 | LISA Balance | Lifetime ISA balance | £0 |
+| General Savings (GIA) | Taxable investment account balance | £5,000 |
+| GIA Cost Basis | Cost basis for capital gains | £5,000 |
+| ISA Annual Limit | Per-person annual ISA limit | £20,000 |
 
 #### Pension Contributions
 Toggle between two modes:
@@ -404,12 +426,7 @@ Toggle between two modes:
 | ISA Growth Mode | How ISA contributions grow: static, income, or inflation | "income" |
 
 #### ISA to SIPP Transfers
-| Field | Description | Example |
-|-------|-------------|---------|
-| ISA to SIPP Enabled | Enable pre-retirement ISA to pension transfers | No |
-| Pension Annual Allowance | Maximum annual pension contribution | £60,000 |
-| ISA to SIPP Max Percent | Max % of allowance to use | 100% |
-| ISA to SIPP Preserve Months | Months of expenses to keep in ISA | 12 |
+The engine supports ISA-to-SIPP transfers for pre-retirement optimisation, but these settings are **not currently exposed in the UI**. If you plan to surface this, add the controls in the Person configuration section and update this guide.
 
 ### Financial Configuration
 
@@ -419,6 +436,7 @@ Toggle between two modes:
 | Growth Rate Source | Manual or from stock index | Custom |
 | Pension Growth Rate | Annual pension pot growth | 5% |
 | Savings Growth Rate | Annual ISA growth | 5% |
+| General Savings Growth | Annual GIA growth (defaults to ISA growth) | 5% |
 | Income Inflation Rate | Annual increase in income needs | 3% |
 | State Pension Inflation | Annual state pension increase | 3% |
 | Tax Band Inflation | Tax band adjustment (0 = frozen) | 3% |
@@ -428,7 +446,6 @@ Toggle between two modes:
 | Field | Description | Default |
 |-------|-------------|---------|
 | Emergency Fund Months | Months of expenses to preserve in ISA | 0 |
-| Inflation Adjusted | Adjust emergency fund for inflation | No |
 
 #### Gradual Growth Decline (Age-in-Bonds)
 | Field | Description | Default |
@@ -465,24 +482,8 @@ Create multiple income tiers for different life phases:
 
 *Example: 5:3 ratio means phase 1 income is 5/3 times higher than phase 2*
 
-#### Guardrails (Guyton-Klinger)
-Dynamic withdrawal adjustments based on portfolio performance:
-
-| Field | Description | Default |
-|-------|-------------|---------|
-| Guardrails Enabled | Enable dynamic adjustments | No |
-| Upper Limit | Withdrawal rate trigger (above initial) | 120% |
-| Lower Limit | Withdrawal rate trigger (below initial) | 80% |
-| Adjustment | Percentage adjustment when triggered | 10% |
-
-*Example: If initial withdrawal rate was 4% but due to market falls it becomes 4.8% (120% of 4%), reduce withdrawals by 10%*
-
-#### VPW (Variable Percentage Withdrawal)
-| Field | Description | Default |
-|-------|-------------|---------|
-| VPW Enabled | Enable variable percentage withdrawals | No |
-| VPW Floor | Minimum as fraction of initial | 80% |
-| VPW Ceiling | Maximum as fraction of initial | 150% |
+#### Guardrails & VPW
+The configuration supports Guardrails and VPW settings internally, but these controls are **not currently exposed in the UI**.
 
 ### Mortgage Configuration
 
@@ -510,6 +511,17 @@ Each mortgage part can be configured:
 | Normal Payoff | Pay off at normal end year |
 | Extended | Extend by 10 years beyond normal |
 | PCLS Payoff | Use 25% pension lump sum to pay off mortgage |
+
+### Inheritance Configuration
+
+You can add multiple inheritance scenarios in Detailed view. Each scenario can model:
+- Year received (tax year start)
+- Estate value split between non-home assets and family home
+- Whether the estate includes the family home (RNRB)
+- Whether the estate is from a couple (double NRB)
+- Charity bequests and transferred NRB/RNRB
+
+---
 
 ### Simulation Settings
 
@@ -594,7 +606,7 @@ The app features a streamlined configuration flow:
 
 ### Understanding Results
 
-![Results Charts](assets/Screenshot_20260118-212314_UK%20Pension%20Planner.jpg)
+![Results Charts](assets/results-income-tax-20260124-annotated.jpg)
 
 #### Results Tab
 The Results tab shows interactive charts:
@@ -608,17 +620,24 @@ Summary information includes:
 - **Depletion Year/Age**: When funds run out (Fixed Income mode)
 - **Sustainable Income**: Maximum monthly income (Depletion mode)
 - **Total Tax Paid**: Lifetime tax across all years
+- **Year-by-Year toggle**: Switch between Future values and Today/Future dual display (defaults to Future)
 
 #### Analysis Tab
-- **Year-by-Year Breakdown**: Detailed view of each simulation year
-- **Income Sources**: State pension, DB pension, withdrawals
-- **Tax Analysis**: Tax paid each year and cumulative
-- **Balance Progression**: How pots change over time
+- **Sensitivity Grid**: Test pension/ISA growth rate combinations
+- **Summary Cards**: Best/worst outcomes and shortfall counts
+- **Apply Scenario**: Send a selected scenario to Results
+- **Performance hint**: The app shows estimated scenario count and may suggest a quicker grid for large ranges
+- **Quick Analysis**: Optional toggle to cap the simulation end age for sensitivity runs only (faster, approximate)
 
 #### Reports Tab
-- **Strategy Comparison**: Side-by-side comparison of all strategies
-- **Sensitivity Analysis**: How results change with different growth rates
-- **Income Timeline**: Visual representation of income sources over time
+- **Preview formats**: Summary, Detailed, CSV, JSON
+- **Export guidance**: Filename, size, MIME type
+
+#### Export Options (Results)
+- **PDF Report**: Formatted report with charts
+- **CSV Summary**: Strategy summary in CSV
+- **ZIP Bundles**: Yearly CSVs or complete bundles
+- **Strategy Comparison**: CSV across all strategies (when available)
 
 ### Tips for Best Results
 
@@ -663,8 +682,8 @@ For questions, feedback, or bug reports, please contact the development team or 
 
 ---
 
-*Last updated: January 2026*
+*Last updated: January 23, 2026*
 
 ---
 
-[← Back to UK Pension Planner](UKPensionPlanner) | [Home](Home)
+[← Back to UK Pension Forecast](index.md) | [Home](wiki/Home.md)

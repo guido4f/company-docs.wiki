@@ -1,4 +1,4 @@
-# Welcome to UK Pension Planner
+# Welcome to UK Pension Forecast
 
 ## Why I Built This App
 
@@ -125,12 +125,22 @@ A good financial adviser is worth their fee many times over. This app might help
 
 The app features a clean, intuitive interface designed for ease of use:
 
-![Configure Screen](assets/Screenshot_20260118-212116_UK%20Pension%20Planner.jpg)
+![Configure Screen](assets/config-person-20260124-annotated.jpg)
 
 - **Configure tab**: Set up people, income requirements, financial assumptions, and mortgages
 - **Results tab**: View simulation outcomes with interactive charts
-- **Analysis tab**: Dive deep into year-by-year breakdowns
-- **Reports tab**: Compare strategies and run sensitivity analysis
+- **Analysis tab**: Run sensitivity analysis across growth rates
+- **Reports tab**: Preview and export reports (Summary, Detailed, CSV, JSON)
+- **About tab**: Version, disclaimers, and privacy policy link
+
+![Analysis – Sensitivity Grid](assets/analysis-grid-20260124-annotated.jpg)
+![Results – Export Menu](assets/results-export-menu-20260124-annotated.jpg)
+![Configure – Inheritance](assets/config-inheritance-20260124-annotated.jpg)
+![Configure – GIA & ISA Limit](assets/config-person-gia-20260124-annotated.jpg)
+
+![Reports – Format + Preview](assets/reports-20260124-annotated.jpg)
+![About – Disclaimer](assets/about-20260124-annotated.jpg)
+![Wizard – Welcome](assets/wizard-20260124-annotated.jpg)
 
 ## How to Use This App
 
@@ -188,8 +198,8 @@ I hope it helps you and your family the way building it helped mine.
 
 ## Documentation
 
-- [User Guide](UKPensionPlanner-User-Guide) — Complete guide to all features, modes, and configuration options
-- [Privacy Policy](UKPensionPlanner-Privacy-Policy) — How your data is handled
+- [User Guide](user-guide.md) — Complete guide to all features, modes, and configuration options
+- [Privacy Policy](privacy-policy.md) — How your data is handled
 
 ---
 
@@ -197,4 +207,4 @@ I hope it helps you and your family the way building it helped mine.
 
 ---
 
-[← Back to Home](Home)
+[← Back to Home](wiki/Home.md)
