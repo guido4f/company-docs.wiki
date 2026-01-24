@@ -59,4 +59,4 @@ We may update this policy from time to time. We will update the effective date a
 
 ---
 
-[← Back to UK Pension Forecast](index.md) | [Home](wiki/Home.md)
+[← Back to UK Pension Forecast](https://github.com/guido4f/company-docs.wiki/UKPensionPlanner) | [Home](https://github.com/guido4f/company-docs.wiki/Home)

@@ -686,4 +686,4 @@ For questions, feedback, or bug reports, please contact the development team or 
 
 ---
 
-[← Back to UK Pension Forecast](index.md) | [Home](wiki/Home.md)
+[← Back to UK Pension Forecast](https://github.com/guido4f/company-docs.wiki/UKPensionPlanner) | [Home](https://github.com/guido4f/company-docs.wiki/Home)

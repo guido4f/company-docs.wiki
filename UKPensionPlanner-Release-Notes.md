@@ -140,11 +140,11 @@ Before making significant financial decisions, please consult a qualified, regul
 
 ## Documentation
 
-Full documentation is available in this repo:
+Full documentation is available in the wiki:
 
-- [Welcome & Overview](index.md)
-- [User Guide](user-guide.md)
-- [Privacy Policy](privacy-policy.md)
+- [Welcome & Overview](https://github.com/guido4f/company-docs.wiki/UKPensionPlanner)
+- [User Guide](https://github.com/guido4f/company-docs.wiki/UKPensionPlanner-User-Guide)
+- [Privacy Policy](https://github.com/guido4f/company-docs.wiki/UKPensionPlanner-Privacy-Policy)
 
 ---
 

@@ -176,7 +176,7 @@ Explore all operating modes and compare strategies.
 
 ## Getting Started
 
-1. **Read the [User Guide](user-guide.md)** — Comprehensive documentation of all features
+1. **Read the [User Guide](https://github.com/guido4f/company-docs.wiki/UKPensionPlanner-User-Guide)** — Comprehensive documentation of all features
 2. **Start simple** — Enter your basic details and see projections
 3. **Play with scenarios** — Change assumptions and see what happens
 4. **Don't panic** — The numbers might seem scary or exciting; they're just projections
@@ -198,8 +198,8 @@ I hope it helps you and your family the way building it helped mine.
 
 ## Documentation
 
-- [User Guide](user-guide.md) — Complete guide to all features, modes, and configuration options
-- [Privacy Policy](privacy-policy.md) — How your data is handled
+- [User Guide](https://github.com/guido4f/company-docs.wiki/UKPensionPlanner-User-Guide) — Complete guide to all features, modes, and configuration options
+- [Privacy Policy](https://github.com/guido4f/company-docs.wiki/UKPensionPlanner-Privacy-Policy) — How your data is handled
 
 ---
 
@@ -207,4 +207,4 @@ I hope it helps you and your family the way building it helped mine.
 
 ---
 
-[← Back to Home](wiki/Home.md)
+[← Back to Home](https://github.com/guido4f/company-docs.wiki/Home)
