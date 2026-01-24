@@ -138,6 +138,26 @@ The app features a clean, intuitive interface designed for ease of use:
 ![Configure – Inheritance](assets/config-inheritance-20260124-annotated.jpg)
 ![Configure – GIA & ISA Limit](assets/config-person-gia-20260124-annotated.jpg)
 
+## What You’ll See
+
+These charts help make the trade-offs visible at a glance:
+
+![Balance Over Time](assets/balance-chart-20260124-annotated.jpg)
+
+Tracks how your total portfolio rises and falls across retirement.
+
+![Income Sources](assets/income-chart-20260124-annotated.jpg)
+
+Shows the mix of work, pensions, and savings income over time.
+
+![Tax Paid](assets/tax-chart-20260124-annotated.jpg)
+
+Highlights the tax impact of different withdrawal years.
+
+![Sensitivity Grid](assets/analysis-grid-chart-20260124-annotated.jpg)
+
+Quickly compares outcomes across different growth assumptions.
+
 ![Reports – Format + Preview](assets/reports-20260124-annotated.jpg)
 ![About – Disclaimer](assets/about-20260124-annotated.jpg)
 ![Wizard – Welcome](assets/wizard-20260124-annotated.jpg)
