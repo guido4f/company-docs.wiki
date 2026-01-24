@@ -1,16 +1,16 @@
-# Welcome to Guido4F
+# Welcome to Company Docs
 
 Documentation and resources for our applications.
 
 ## Our Apps
 
-### [UK Pension Forecast](../index.md)
+### [UK Pension Forecast](UKPensionPlanner)
 
 A mobile application to help UK residents plan for retirement. Demystifies pension drawdown, ISAs, LISAs, and tax-efficient withdrawal strategies.
 
-- [Welcome & Overview](../index.md)
-- [User Guide](../user-guide.md)
-- [Privacy Policy](../privacy-policy.md)
+- [Welcome & Overview](UKPensionPlanner)
+- [User Guide](UKPensionPlanner-User-Guide)
+- [Privacy Policy](UKPensionPlanner-Privacy-Policy)
 
 ---
 
