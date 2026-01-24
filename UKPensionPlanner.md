@@ -105,6 +105,8 @@ The projections in this app are based on assumptions that may not reflect realit
 
 Retirement planning involves countless variables:
 
+![Sensitivity Grid](assets/analysis-grid-chart-20260124-annotated.jpg)
+
 - How long will you live? (No one knows)
 - What will inflation average over 40 years? (Educated guess at best)
 - What returns will markets deliver? (Historically 4-7% real, but with huge variation)
