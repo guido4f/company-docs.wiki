@@ -1,4 +1,4 @@
-# Welcome to UK Pension Forecast
+# Welcome to UK Pension Planner
 
 ## Why I Built This App
 

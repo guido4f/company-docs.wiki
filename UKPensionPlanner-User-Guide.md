@@ -1,6 +1,6 @@
-# UK Pension Forecast - User Guide
+# UK Pension Planner - User Guide
 
-A comprehensive guide to using the UK Pension Forecast mobile app for retirement planning and pension drawdown forecasting.
+A comprehensive guide to using the UK Pension Planner mobile app for retirement planning and pension drawdown forecasting.
 
 ## Table of Contents
 
@@ -17,7 +17,7 @@ A comprehensive guide to using the UK Pension Forecast mobile app for retirement
 
 ## Overview
 
-UK Pension Forecast is a mobile application designed to help UK residents plan their retirement by forecasting pension drawdown scenarios. The app simulates various strategies for withdrawing from pensions and ISAs while minimising tax and maximising income sustainability.
+UK Pension Planner is a mobile application designed to help UK residents plan their retirement by forecasting pension drawdown scenarios. The app simulates various strategies for withdrawing from pensions and ISAs while minimising tax and maximising income sustainability.
 
 ### Key Features
 
@@ -686,4 +686,4 @@ For questions, feedback, or bug reports, please contact the development team or 
 
 ---
 
-[← Back to UK Pension Forecast](https://github.com/guido4f/company-docs.wiki/UKPensionPlanner) | [Home](https://github.com/guido4f/company-docs.wiki/Home)
+[← Back to UK Pension Planner](https://github.com/guido4f/company-docs.wiki/UKPensionPlanner) | [Home](https://github.com/guido4f/company-docs.wiki/Home)

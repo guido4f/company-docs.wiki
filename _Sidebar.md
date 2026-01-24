@@ -4,7 +4,7 @@
 
 ---
 
-### UK Pension Forecast
+### UK Pension Planner
 - [Overview](../index.md)
 - [User Guide](../user-guide.md)
 - [Release Notes](../release-notes.md)

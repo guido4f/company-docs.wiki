@@ -1,8 +1,8 @@
-# UK Pension Forecast - Initial Public Release
+# UK Pension Planner - Initial Public Release
 
-## Introducing UK Pension Forecast
+## Introducing UK Pension Planner
 
-We're excited to announce the first public release of UK Pension Forecast - a free mobile app designed to help UK residents understand and plan their retirement.
+We're excited to announce the first public release of UK Pension Planner - a free mobile app designed to help UK residents understand and plan their retirement.
 
 Whether you're just starting to think about pensions or you're approaching retirement, this app helps you explore different scenarios and understand how your savings decisions today affect your future.
 
@@ -118,7 +118,7 @@ The app automatically tests multiple withdrawal strategies and recommends the be
 
 ### This Is Not Financial Advice
 
-UK Pension Forecast is an educational tool, not a regulated financial product. The projections are based on assumptions that may not reflect reality:
+UK Pension Planner is an educational tool, not a regulated financial product. The projections are based on assumptions that may not reflect reality:
 
 - Investment returns are not guaranteed
 - Tax rules change frequently
@@ -156,7 +156,7 @@ We'd love to hear from you! If you have suggestions, find bugs, or just want to 
 
 ## Thank You
 
-Thank you for trying UK Pension Forecast. We hope it helps you and your family make better decisions about saving for the future.
+Thank you for trying UK Pension Planner. We hope it helps you and your family make better decisions about saving for the future.
 
 *The best time to start saving for retirement was 20 years ago. The second best time is today.*
 
