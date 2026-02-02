@@ -11,6 +11,7 @@ A mobile application to help UK residents plan for retirement. Demystifies pensi
 - [Welcome & Overview](UKPensionPlanner)
 - [User Guide](UKPensionPlanner-User-Guide)
 - [Privacy Policy](UKPensionPlanner-Privacy-Policy)
+- [BDD Specifications](UKPensionPlanner-BDD)
 
 ---
 

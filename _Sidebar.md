@@ -9,6 +9,7 @@
 - [User Guide](UKPensionPlanner-User-Guide)
 - [Release Notes](UKPensionPlanner-Release-Notes)
 - [Privacy Policy](UKPensionPlanner-Privacy-Policy)
+- [BDD Specifications](UKPensionPlanner-BDD)
 
 ---
 
