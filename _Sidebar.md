@@ -1,21 +1,21 @@
-## Navigation
+## PodRecall
 
-**[Home](Home)**
+- [[PodRecall|Overview]]
+- [[PodRecall-Architecture|Architecture]]
+- [[PodRecall-Implementation-Status|Status]]
+- [[PodRecall-Roadmap|Roadmap]]
+- [[PodRecall-Feature-Plan|Features]]
+
+### Guides
+- [[PodRecall-Authentication|Authentication]]
+- [[PodRecall-Transcription|Transcription]]
+- [[PodRecall-USB-Deployment|USB Deployment]]
+
+### Resources
+- [[PodRecall-Privacy-Policy|Privacy Policy]]
+- [[PodRecall-Release-Notes|Release Notes]]
 
 ---
 
-### UK Pension Planner
-- [Overview](UKPensionPlanner)
-- [User Guide](UKPensionPlanner-User-Guide)
-- [Release Notes](UKPensionPlanner-Release-Notes)
-- [Privacy Policy](UKPensionPlanner-Privacy-Policy)
-- [BDD Specifications](UKPensionPlanner-BDD)
-
----
-
-### PodRecall
-- [Overview](PodRecall)
-
----
-
-[GitHub](https://github.com/guido4f)
+## Other Apps
+- [[UKPensionPlanner|UK Pension Planner]]
