@@ -15,6 +15,18 @@ A mobile application to help UK residents plan for retirement. Demystifies pensi
 
 ---
 
+### [Workout Assistant](WorkoutAssistant)
+
+A cross-platform app that guides resistance training workouts with intelligent audio cues overlaid on your existing music or podcast stream.
+
+- [Welcome & Overview](WorkoutAssistant)
+- [User Guide](WorkoutAssistant-User-Guide)
+- [Privacy Policy](WorkoutAssistant-Privacy-Policy)
+- [Release Notes](WorkoutAssistant-Release-Notes)
+- [BDD Specifications](WorkoutAssistant-BDD)
+
+---
+
 ### [PodRecall](PodRecall)
 
 *Coming soon* - An app to help you remember and revisit key moments from your favourite podcasts.
