@@ -11,6 +11,30 @@ A mobile application to help UK residents plan for retirement. Demystifies pensi
 - [Welcome & Overview](UKPensionPlanner)
 - [User Guide](UKPensionPlanner-User-Guide)
 - [Privacy Policy](UKPensionPlanner-Privacy-Policy)
+- [BDD Specifications](UKPensionPlanner-BDD)
+
+---
+
+### [Workout Assistant](WorkoutAssistant)
+
+A cross-platform app that guides resistance training workouts with intelligent audio cues overlaid on your existing music or podcast stream.
+
+- [Welcome & Overview](WorkoutAssistant)
+- [User Guide](WorkoutAssistant-User-Guide)
+- [Privacy Policy](WorkoutAssistant-Privacy-Policy)
+- [Release Notes](WorkoutAssistant-Release-Notes)
+- [BDD Specifications](WorkoutAssistant-BDD)
+
+---
+
+### [Guido's TimeLapse Video App](Timelapse)
+
+Stabilised cycling timelapses, no laptop required. Pairs with an M5Stack CamS3 camera over Bluetooth + WiFi to sync, stabilise, and encode rides into shareable MP4s — entirely on-device.
+
+- [Welcome & Overview](Timelapse)
+- [User Guide](Timelapse-User-Guide)
+- [Release Notes](Timelapse-Release-Notes)
+- [Privacy Policy](Timelapse-Privacy-Policy)
 
 ---
 

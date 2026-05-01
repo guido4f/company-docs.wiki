@@ -9,6 +9,24 @@
 - [User Guide](UKPensionPlanner-User-Guide)
 - [Release Notes](UKPensionPlanner-Release-Notes)
 - [Privacy Policy](UKPensionPlanner-Privacy-Policy)
+- [BDD Specifications](UKPensionPlanner-BDD)
+
+---
+
+### Workout Assistant
+- [Overview](WorkoutAssistant)
+- [User Guide](WorkoutAssistant-User-Guide)
+- [Release Notes](WorkoutAssistant-Release-Notes)
+- [Privacy Policy](WorkoutAssistant-Privacy-Policy)
+- [BDD Specifications](WorkoutAssistant-BDD)
+
+---
+
+### Timelapse
+- [Overview](Timelapse)
+- [User Guide](Timelapse-User-Guide)
+- [Release Notes](Timelapse-Release-Notes)
+- [Privacy Policy](Timelapse-Privacy-Policy)
 
 ---
 
