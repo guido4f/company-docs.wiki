@@ -44,6 +44,15 @@ Stabilised cycling timelapses, no laptop required. Pairs with an M5Stack CamS3 c
 
 ---
 
+### [Sail Planner](SailPlanner)
+
+Plan multi-day cruises for sailing yachts, one sailing day at a time, from the west of Ireland to the Baltic.
+
+- [Overview](SailPlanner)
+- [Open the planner](https://sailing.guido4pas.com/planner/)
+
+---
+
 ## About
 
 These apps are personal projects built to solve real problems. They are provided free of charge for educational and personal use.

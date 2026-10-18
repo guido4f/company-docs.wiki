@@ -35,4 +35,10 @@
 
 ---
 
+### Sail Planner
+- [Overview](SailPlanner)
+- [Open the planner](https://sailing.guido4pas.com/planner/)
+
+---
+
 [GitHub](https://github.com/guido4f)
