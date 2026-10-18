@@ -18,9 +18,9 @@ from Dorset, how many days does it really take, with comfortable days and sensib
 
 It is built around how cruising crews actually plan:
 
-- **Days, not miles.** You set a target day (for example 5 hours), a preferred range and an absolute maximum. The
-  planner keeps days near your target. When a trip does not fit your days, it takes more days rather than making the
-  days longer, and says so (you can choose the opposite).
+- **Days, not miles.** Plan by hours a day (for example 5 hours: the planner keeps every day near it and tells you how
+  many days the cruise takes, with rest days as you choose) or by number of days (the cruise fits your days, with longer
+  sailing days if needed, and the plan says if it still does not fit).
 - **Stops you would actually use.** Marinas, harbours, moorings and anchorages from OpenStreetMap, with your preference
   for each type. You can add your own anchorage where none is mapped.
 - **Every choice explained.** Each day lists why it was chosen ("close to your target day length", "arrives in
@@ -30,8 +30,8 @@ It is built around how cruising crews actually plan:
 
 ## What it does
 
-- **Plans multi-day cruises** from a start to a destination, through any stops you want to call at, within your trip
-  length and spare days for weather.
+- **Plans multi-day cruises** from a start to a destination, through any stops you want to call at, by hours a day or
+  within your trip length and spare days for weather.
 - **Draws a planning route** for every day that keeps clear of known land, with the harbour approach shown separately.
 - **Uses the weather forecast** for the next days: wind, waves, swell and currents along the route, your boat's speed
   under sail or motor, and the best departure time within your window. It notes wind against tide, foul streams in
@@ -44,7 +44,9 @@ It is built around how cruising crews actually plan:
 - **Checks tonight's ports** against your must-haves (water, shore power, visitor berths) and the overnight forecast.
 - **Helps choose a boat**: the keel decision page compares candidate boats (fixed, twin or lifting keels) against the
   spots you want to visit, using surveyed depths and tide levels.
-- **Shares trips** with a read-only link. There are no accounts: whoever has the edit link can change the trip.
+- **Keeps and shares your trips.** Without signing in, your trips are remembered in your browser. Sign in with Google
+  (optional) to keep them on every device. Each trip has a view link and an edit link for your crew; someone signed in
+  who opens either can save the trip to their own list.
 
 ## Coverage
 
@@ -89,8 +91,10 @@ the skipper's judgement, with official charts and pilotage.
 
 ## Privacy
 
-There are no user accounts and no tracking or advertising. A trip is reached only through its links: the edit link stays
-in your browser, and you choose whom to give the read-only link. To limit abuse, the server records the internet address
+There is no tracking or advertising. Signing in is optional. Without it, a trip is reached only through its links, which
+stay in your browser until you share them. If you sign in with Google, the planner stores your Google account's id, email
+address and name, and which trips and boats are on your list (with copies of their links, encrypted), so your trips open on
+every device you sign in on; nothing else about your Google account is read. To limit abuse, the server records the internet address
 of each request in its logs, kept for up to 30 days, and uses it for rate limits. Map tiles are loaded by your browser from
 OpenFreeMap and OpenSeaMap. Forecasts are fetched by the server for the route, not from your device's location. The AI
 features of the planner are switched off on the public site.
