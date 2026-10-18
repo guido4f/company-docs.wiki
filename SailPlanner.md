@@ -40,10 +40,11 @@ It is built around how cruising crews actually plan:
 - **Respects daylight**, including the long northern summer nights, and the rules of the Kiel Canal (motoring only, in
   daylight, with draft and mast-height limits).
 - **Lets you change the plan as you go**: stay another day, replan from any day with a fresh forecast, stop somewhere
-  else tonight, or add a stop on the way. Earlier days stay as they were.
+  else tonight (or drag a night's stop on the map onto a nearby anchorage, mooring or harbour), or add a stop on the
+  way. Earlier days stay as they were.
 - **Checks tonight's ports** against your must-haves (water, shore power, visitor berths) and the overnight forecast.
-- **Helps choose a boat**: the keel decision page compares candidate boats (fixed, twin or lifting keels) against the
-  spots you want to visit, using surveyed depths and tide levels.
+- **Helps choose a boat** (when you run the planner yourself): the keel decision compares candidate boats (fixed, twin
+  or lifting keels) against spots you have surveyed, using your own depths and tide levels. It is not on the public site.
 - **Keeps and shares your trips.** Without signing in, your trips are remembered in your browser. Sign in with Google
   (optional) to keep them on every device. Each trip has a view link and an edit link for your crew; someone signed in
   who opens either can save the trip to their own list.
