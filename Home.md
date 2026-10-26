@@ -49,6 +49,7 @@ Stabilised cycling timelapses, no laptop required. Pairs with an M5Stack CamS3 c
 Plan multi-day cruises for sailing yachts, one sailing day at a time, from the west of Ireland to the Baltic.
 
 - [Overview](SailPlanner)
+- [Privacy and cookies](SailPlannerPrivacy)
 - [Open the planner](https://sailing.guido4pas.com/planner/)
 
 ---

@@ -37,6 +37,7 @@
 
 ### Sail Planner
 - [Overview](SailPlanner)
+- [Privacy and cookies](SailPlannerPrivacy)
 - [Open the planner](https://sailing.guido4pas.com/planner/)
 
 ---

@@ -92,13 +92,7 @@ the skipper's judgement, with official charts and pilotage.
 
 ## Privacy
 
-There is no tracking or advertising. Signing in is optional. Without it, a trip is reached only through its links, which
-stay in your browser until you share them. If you sign in with Google, the planner stores your Google account's id, email
-address and name, and which trips and boats are on your list (with copies of their links, encrypted), so your trips open on
-every device you sign in on; nothing else about your Google account is read. To limit abuse, the server records the internet address
-of each request in its logs, kept for up to 30 days, and uses it for rate limits. Map tiles are loaded by your browser from
-OpenFreeMap and OpenSeaMap. Forecasts are fetched by the server for the route, not from your device's location. The AI
-features of the planner are switched off on the public site.
+There are no cookies, tracking or advertising, and signing in is optional. The planner stores only what its features need, in your browser and, if you sign in, on the server. Map tiles come from OpenFreeMap and OpenSeaMap, which see your internet address; the full notice is on the [Privacy and cookies](SailPlannerPrivacy) page.
 
 ---
 
