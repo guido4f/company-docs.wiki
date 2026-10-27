@@ -51,29 +51,37 @@ It is built around how cruising crews actually plan:
 
 ## Coverage
 
-From the west coast of Ireland to the Gulf of Finland, and from the Loire estuary in France to Shetland.
+From the west coast of Ireland to the Gulf of Finland, and from Shetland south through the Bay of Biscay, Spain and
+Portugal to Gibraltar and up the Mediterranean to Marseille, Corsica, Liguria and Sardinia.
 
 | Area | Plannable stops |
 |---|---:|
-| Sweden | about 870 |
-| Denmark | about 810 |
-| France: Loire, Brittany, Normandy, Picardy | about 750 |
-| Germany: North Sea coast, Kiel Canal, Baltic coast | about 590 |
+| Sweden | about 1,120 |
+| France: Channel, Atlantic and Mediterranean coasts, Corsica | about 1,280 |
+| Germany: North Sea coast, Kiel Canal, Baltic coast | about 1,030 |
+| Netherlands | about 910 |
+| Spain, including the Balearics | about 750 |
+| United Kingdom: Great Britain and Northern Ireland | about 690 |
+| Denmark | about 600 |
+| Italy: the north-west, Sardinia and the other islands | about 590 |
+| Estonia, Latvia, Lithuania | about 380 |
 | Finland and Åland | about 430 |
-| Estonia, Latvia, Lithuania | about 320 |
-| Belgium and the Netherlands | about 220 |
-| England: the Channel coast | about 200 |
-| Scotland, including the Hebrides, Orkney and Shetland | about 150 |
-| Ireland and Northern Ireland | about 120 |
-| Poland: the Baltic coast | about 115 |
-| England: the east coast | about 90 |
-| Wales, north-west England and the Isle of Man | about 60 |
-| Channel Islands | about 25 |
-| **In total** | **about 4,800** |
+| Poland: the Baltic coast | about 170 |
+| Portugal | about 140 |
+| Ireland | about 95 |
+| Belgium | about 90 |
+| Channel Islands and Isle of Man | about 40 |
+| Gibraltar and Monaco | about 6 |
+| **In total** | **about 8,300** |
 
 Some coasts, especially the west of Scotland and Ireland, have fewer anchorages mapped in OpenStreetMap than are used in
-practice; add your own anchorage where you know one. Norway and the inland waterways (Caledonian, Crinan and Göta
-canals) are not covered yet.
+practice; add your own anchorage where you know one. Norway and the eastern Mediterranean are not covered yet. Rivers
+and canals reach inland harbours (about 1,300 of the stops), but not every lake behind a lock.
+
+Long crossings are planned by hops along the coast: the data holds no hop of more than about 75 nautical miles, so a
+passage such as the Bay of Biscay (Brest to A Coruña, about 330 nautical miles) is not planned as one crossing. The
+planner goes round by the French and Spanish coasts and shows the longer legs, which you acknowledge. When a day's
+sailing cannot be done in daylight, the plan is still shown, with the night sailing flagged and acknowledged.
 
 ## What it does not check
 
