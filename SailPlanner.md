@@ -79,14 +79,26 @@ canals) are not covered yet.
 
 The planning route avoids known land to estimate distance and time. It has **not** checked rocks, drying areas, wrecks,
 obstructions, traffic separation schemes, military or exclusion zones, cables, local restrictions, harbour entrance
-conditions, Notices to Mariners, or whether the depth suits your boat. Forecasts are model output at coarse resolution
+conditions, Notices to Mariners, or whether the depth suits your boat (without the depth layer, routes know nothing of banks). Forecasts are model output at coarse resolution
 (about 8 km for currents and sea level). The planner never says a route, anchorage or depth is free of danger: that is
 the skipper's judgement, with official charts and pilotage.
+
+## Depth
+
+Where the depth layer is switched on (it is not yet on the public site), routes use the EMODnet DTM 2024: depths at chart datum (LAT) on a grid of about 115 m. Your boat is planned on the draft class that covers its draught (1.5, 2.0 or 2.6 m) plus a 0.5 m allowance; the tide is not counted. Water shallower than that costs three times as much to cross and drying ground ten times, so routes go round banks where they can, and each leg reports the miles that are shallow, that dry, or where the data is unknown, with warnings. The figures are planning estimates from a coarse survey model: not for navigation.
+
+## Tide timing
+
+Where a leg crosses ground that dries at chart datum and its date is inside the weather forecast, the planner times the crossing to the tide. It takes the forecast sea level (Open-Meteo, a grid of about 8 km, relative to mean sea level), adds the height of mean sea level above chart datum at that place, and offers only departures where the water over the highest ground of the stretch is at least your draught plus 0.5 m. Among those it prefers a departure with a further 0.5 m to spare, and says so when none has. If no departure of the day has the water, the leg says so and the planner may offer another day or stop.
+
+The height of mean sea level above chart datum comes from the SHOM Références Altimétriques Maritimes at French ports within 25 km, otherwise from the EMODnet mean sea level conversion; where neither knows it, the stretch is not timed. Not timed either: legs beyond the forecast or with no start date (they say to plan to cross within about two hours of high water), and narrow river and estuary channels that the 115 m depth grid cannot see. The sea level is coarse in estuaries and harbours, so every timed crossing is approximate: check the tide tables for the harbour.
 
 ## Data and credits
 
 - Stops, places, amenities and land: © OpenStreetMap contributors, ODbL.
 - Map: © OpenFreeMap © OpenMapTiles, data from OpenStreetMap; seamarks © OpenSeaMap contributors.
+- Depth: EMODnet Bathymetry Consortium (2024), EMODnet Digital Bathymetry (DTM 2024), CC BY 4.0, https://doi.org/10.12770/cf51df64-56f9-4a99-b1aa-36b8d7b743a1. Not for navigation.
+- Tide reference (height of mean sea level above chart datum): Shom, 2025, Références Altimétriques Maritimes, https://dx.doi.org/10.17183/MAREE_COURANTS_RAM, Licence Ouverte 2.0 (Etalab); EMODnet Bathymetry Consortium (2024), EMODnet Digital Bathymetry (DTM 2024), mean sea level conversion, CC BY 4.0, https://doi.org/10.12770/cf51df64-56f9-4a99-b1aa-36b8d7b743a1. Approximate: check the tide tables for the harbour.
 - Weather, waves, currents and sea level: Open-Meteo (CC BY 4.0), used under its free non-commercial terms.
 - Port descriptions, where shown: Wikipedia and Wikivoyage contributors (CC BY-SA 4.0), with a link to each source.
 
