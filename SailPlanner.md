@@ -83,6 +83,27 @@ passage such as the Bay of Biscay (Brest to A Coruña, about 330 nautical miles)
 planner goes round by the French and Spanish coasts and shows the longer legs, which you acknowledge. When a day's
 sailing cannot be done in daylight, the plan is still shown, with the night sailing flagged and acknowledged.
 
+## Choosing stops for the wind
+
+For the days the weather forecast covers (about a week), the planner does not only pick each night's stop by distance. It
+simulates the candidate legs of each day with the forecast wind, waves and currents and your boat's polar, and prefers the stop
+whose leg costs least once the hours motoring and the hours beating to windward are counted. So it may take a slightly longer
+leg that can be sailed in place of a shorter one into the wind. Beyond the forecast the stops are chosen by distance and your
+boat's nominal speed, as before. The route of each leg is still the shortest water route; the planner does not bend a route to
+the wind.
+
+The preference "Prefer sailing over motoring" makes motoring and beating to windward count for more in that choice. It does not
+forbid either.
+
+When the forecast changed a day's stop, that day says why, with the planner's figures for both legs. "Chosen for the wind" means the
+chosen leg has at least 15 minutes less motoring and beating than the stop the planner would have taken without the forecast.
+"Chosen by the forecast conditions" means the stop differs because of the tidal stream and waves, and the wind figures are about
+equal. "Beating" is time under sail with the wind within 45 degrees of the course.
+
+Forecasts can be wrong, and the figures are a model's estimate, not what you will find. Check the latest forecast before you go. If
+the search runs out of its time or work allowance, the day from which stops were chosen without the forecast carries a warning
+(`FORECAST_SEARCH_LIMITED`), and the planner shows the plan it has.
+
 ## What it does not check
 
 The planning route avoids known land to estimate distance and time. It has **not** checked rocks, drying areas, wrecks,
