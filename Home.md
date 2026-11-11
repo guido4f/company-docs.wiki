@@ -54,6 +54,17 @@ Plan multi-day cruises for sailing yachts, one sailing day at a time, from the w
 
 ---
 
+### [Family Signpost](FamilySignpost)
+
+Wooden fingerposts whose arms show where family members are today: a name, a town and a distance, refreshed every minute. A private family project.
+
+- [Overview](FamilySignpost)
+- [Signpost guide](FamilySignpost-Guide)
+- [Phone setup](FamilySignpost-Phone-Setup)
+- [Privacy](FamilySignpostPrivacy)
+
+---
+
 ## About
 
 These apps are personal projects built to solve real problems. They are provided free of charge for educational and personal use.
