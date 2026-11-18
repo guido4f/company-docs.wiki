@@ -40,8 +40,11 @@ The small button on the post has two uses:
 | Needs re-pairing | The family service no longer recognises this post | Contact the family administrator |
 | Not paired | The post has never been paired | Contact the family administrator |
 
-Each arm also shows the local time and temperature (°C) where that person is, with a faint picture of the weather
-behind the text. People shown at country level get the time only, as one country can have many kinds of weather.
+Each arm also shows the local time and temperature (°C) where that person is, over a picture of their weather for the
+current hour: a bright blue sky with the sun, a navy night sky with the moon and stars, grey with blue rain stripes,
+clouds, fog, snow, or a stormy purple sky with lightning. During a thunderstorm the arm flashes now and then, but not
+while the post is dimmed for the night. People shown at country level get the time only, on black, as one country can
+have many kinds of weather.
 
 If an arm shows a name in grey with a home town, that person's phone is paused or hasn't reported for two weeks. The
 post itself is fine.

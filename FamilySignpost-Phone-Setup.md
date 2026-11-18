@@ -18,8 +18,11 @@ yourself and don't forward it.
 ## OwnTracks
 
 1. Install **OwnTracks** from the App Store or Google Play. It is free and has no adverts or account.
-2. Tap your setup link on the phone, or scan the QR code with the camera. OwnTracks opens and configures itself.
-3. Allow location access, and change these settings so it can report in the background:
+2. **iPhone only:** open OwnTracks, tap **ⓘ** then **Settings**, and turn on the option that allows **configuration by
+   URL or file**. Newer versions refuse setup links until you do, with the message "URI or file configuration not
+   allowed". You can turn it off again once connected.
+3. Tap your setup link on the phone, or scan the QR code with the camera. OwnTracks opens and configures itself.
+4. Allow location access, and change these settings so it can report in the background:
 
 **iPhone**
 - Settings > OwnTracks > Location: **Always**, with **Precise Location** on.
@@ -32,7 +35,7 @@ yourself and don't forward it.
 - On Samsung, Xiaomi, OnePlus, Huawei and similar phones, also remove OwnTracks from any "sleeping apps" or battery saver
   list. [dontkillmyapp.com](https://dontkillmyapp.com) has the steps for each make.
 
-4. In OwnTracks, tap the upload button once. Within a minute your arm on the signposts updates.
+5. In OwnTracks, tap the upload button once. Within a minute your arm on the signposts updates.
 
 OwnTracks uses very little battery: it relies on the phone's own "significant location change" signals rather than
 GPS tracking.
