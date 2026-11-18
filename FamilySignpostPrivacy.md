@@ -28,10 +28,16 @@ places.
 
 ## Who can see it
 
-- **The signposts** see only the ready-made text for their arms: name, town or country, distance and the dot.
+- **The signposts** see only the ready-made text for their arms: name, town or country, distance and the dot, plus
+  the local time and weather there.
 - **The family administrator** can see the same records through an admin tool.
 - Nobody else. The service has no public pages, no sharing, no analytics and no adverts, and the data is never sold or
   passed to anyone.
+
+**Weather:** to show the local time and weather on an arm, the service asks the free weather service Open-Meteo for
+the weather at the centre of the town (or country) shown, rounded to about 10 km. It sends only that point: no
+names, no IDs, nothing about who is there. Each town is looked up at most every half hour, however many people
+are in it.
 
 ## Your choices
 
