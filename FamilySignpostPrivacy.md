@@ -1,5 +1,8 @@
 # Family Signpost: privacy
 
+This page covers phones reporting through OwnTracks. The phone app has its own
+[privacy policy](SignpostLocatorPrivacy).
+
 The signpost exists to show family members roughly where each other are. It is designed to know as little as possible
 to do that.
 

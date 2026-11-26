@@ -38,3 +38,4 @@ not available to the public; these pages explain how it works for the family mem
 - [Signpost guide](FamilySignpost-Guide): setting up a post at home, Wi-Fi, the button and what the screens mean
 - [Phone setup](FamilySignpost-Phone-Setup): putting your phone on the signpost, and keeping it reporting
 - [Privacy](FamilySignpostPrivacy): exactly what is stored, for how long, and who can see it
+- [Signpost Locator app: privacy](SignpostLocatorPrivacy): what the test version of the phone app collects
