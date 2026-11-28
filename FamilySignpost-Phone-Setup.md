@@ -35,7 +35,8 @@ yourself and don't forward it.
 - On Samsung, Xiaomi, OnePlus, Huawei and similar phones, also remove OwnTracks from any "sleeping apps" or battery saver
   list. [dontkillmyapp.com](https://dontkillmyapp.com) has the steps for each make.
 
-5. In OwnTracks, tap the upload button once. Within a minute your arm on the signposts updates.
+5. In OwnTracks, tap the upload button once. Your arm on the signposts updates at their next check, within the hour
+   (straight away if someone presses a signpost's button for two seconds).
 
 OwnTracks uses very little battery: it relies on the phone's own "significant location change" signals rather than
 GPS tracking.
