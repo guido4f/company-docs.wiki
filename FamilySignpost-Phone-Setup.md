@@ -1,7 +1,8 @@
 # Family Signpost: phone setup
 
-Your phone tells the signpost where you are. It reports when you have moved a meaningful distance, and otherwise at
-most about once an hour. Only the town (or country) is kept; see [Privacy](FamilySignpostPrivacy).
+Your phone tells the signpost where you are. It reports only when you may have changed town (moved about 2 km, at most
+every 15 minutes), and otherwise once a day to say it's still there. Only the town (or country) is kept; see
+[Privacy](FamilySignpostPrivacy).
 
 The family administrator gives you a **setup QR code** (or a link). Scan it with your phone's camera, or open the link
 on the phone: the page that opens takes you through installing OwnTracks, connecting it, and the settings below, and
