@@ -61,6 +61,11 @@ When someone posts a family message from the app, every arm shows it in turn for
 minutes, until it ends. A status (such as "On holiday 🌴") stays on that person's own arm instead of their town. A new
 message arrives within 10 minutes, or at once if you press the button for two seconds.
 
+## Sharing the arms
+
+With more people than arms, everyone takes a turn on every arm, one turn at a time (30 minutes by default). A
+status holds its arm until it ends.
+
 ## Designs
 
 A family admin can change the layout from the app: arms on both sides of the post, all on one side, alternating, or

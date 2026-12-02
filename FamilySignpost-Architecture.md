@@ -77,8 +77,8 @@ brightness and the layout.
 
 - **Polling:** a post asks for its arms at least every 10 minutes, and sooner when something is due to change (a
   message starting or ending, night dimming). Responses carry an ETag, so an unchanged display costs almost nothing.
-- **Arranging arms:** an admin chooses who goes on which arm, or lets the service sort people by direction or distance
-  from the post.
+- **Arranging arms:** with no more people than arms, each person has an arm of their own. With more people than arms,
+  everyone goes round every arm, a turn at a time (30 minutes by default, set per post).
 - **Designs:** both sides, one side, alternating, or tall "beach hut" doors. Each arm's screen can be rotated in any of
   four orientations to match how it is mounted.
 - **Weather:** the service asks Open-Meteo for the weather at each town's centre, rounded to about 10 km, at most every
