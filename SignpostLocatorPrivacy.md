@@ -1,71 +1,109 @@
-# Signpost Locator app: privacy policy
+# Signpost app: privacy policy
 
-Last updated: 24 November 2026
+Last updated: 2 December 2026
 
-This policy covers the **Signpost Locator** Android app (shown as "Signpost" on your phone) and the sign-in service
-it uses. The family signpost's current phone reporting, through OwnTracks, is covered by a
+This policy covers the **Signpost** app for iPhone and Android (listed in testing as Signpost Locator), the service it
+uses, and the family signposts it sets up. People who report through the OwnTracks app instead are covered by a
 [separate page](FamilySignpostPrivacy).
 
 **Contact:** signpost-support@guido4pas.com
 
 ## The short version
 
-- This is an early test version. It does **not** ask for or use your location, and has no location sharing.
-- You can explore the example without an account. Its people and places are made up.
-- Signing in uses your email address and a nickname.
-- There are no adverts or analytics in the app, and your data is never sold.
+- Your **precise position never leaves your phone.** The app picks the nearest town on the phone and sends only that
+  town (or just the country, if you choose).
+- The service keeps **only your latest update**, with **no history**. It is deleted after 24 hours without a fresh
+  one, or at once when you pause.
+- Sharing is **off until you turn it on**, and you choose which signposts may show you.
+- **No adverts, no analytics, no tracking.** Your data is never sold.
+- You can **delete your account in the app** at any time.
 
 ## What we collect and why
 
 | Data | Why | How long it is kept |
 | --- | --- | --- |
-| Email address | To send sign-in codes and find your account | Until your account is deleted |
-| Nickname you choose | To show in the app | Until you change it or your account is deleted |
-| Account ID and creation date | To run your account | Until your account is deleted |
-| Sign-in code | To check the email address is yours | Works for 10 minutes and once; stored only as a one-way fingerprint |
+| Email address | To send sign-in codes and find your account | Until you delete your account |
+| Nickname and the name shown on the posts | To show in the app and on the signposts | Until you change it or delete your account |
+| Your home town | Shown on your arm while you are paused or have no recent update | Until you change it or delete your account |
+| Your latest place: a town (or country) and when it was observed | To show on the signposts you chose | Replaced by your next update; deleted after 24 hours without one, or when you pause |
+| Your sharing choices (on or off, town or country, which signposts) and the version of this policy you agreed to | To show you only where you agreed | Until you change them or delete your account |
+| Your status and family messages: the text, emoji, your first name and when it shows | To show on your family's signposts | Deleted a day after it was sent, or when it ends if that is later |
+| Family membership and role (admin, or family and friends) | To run your family's signposts | Until you leave the family or delete your account |
+| Invitations | To let someone join your family | They work once and expire after 3 days |
+| Sign-in code | To check that the email address is yours | Works once, for 10 minutes; stored only as a one-way fingerprint |
 | Session: created, last used and expiry times | To keep your phone signed in | Until you sign out; otherwise it expires after 90 days without use |
 | Internet (IP) address | To limit repeated sign-in attempts and run the service securely | In memory for limiting attempts; our hosting provider may also keep it in its request logs for a limited time |
 
-Expired codes and sessions stop working at once. The stored records are then removed automatically, usually within a
-day or so.
+From your place, the service works out the distance and compass direction to each signpost, for the display. It
+never receives or stores your coordinates.
 
-The app's own service logs record the type of request, its result and timing, and sometimes an account ID. They
-never record email addresses, sign-in codes, session keys or places.
+The service's logs record the type of request, its result and timing, and sometimes an account or signpost ID, for up
+to 30 days. They never record places, email addresses, sign-in codes, messages or session keys. No backups are made,
+so nothing about you lingers in one.
 
-If your email address is registered as a signpost administrator, the app also shows the signposts you manage.
+## Location
 
-## On your phone
+- **Share now:** when you tap Share, the app asks for your approximate location, picks the nearest town on the phone
+  and sends only that town.
+- **Keep my signpost up to date (optional):** if you turn this on, the app checks the nearest town in the background a
+  few times a day. It sends an update only when your town has changed or your last update is about to expire. This
+  needs "Always" (iPhone) or "Allow all the time" (Android) location permission. You can turn it off in the app or in
+  your phone's settings at any time.
+- **Choose a place myself:** you can pick a town by hand, with no location permission at all.
 
-Your session key is kept in Android's secure storage and is removed when you sign out. The example and the list of
-places stay on your phone. Uninstalling the app does not delete your account.
+## Camera and Bluetooth
+
+- The **camera** is used only to scan a QR code: an invitation, or the code a signpost shows during setup. Images are
+  never stored or sent.
+- **Bluetooth** is used only while you set up a signpost, to give it your home Wi-Fi details directly. Your Wi-Fi
+  password goes from your phone to the signpost and is never sent to us.
+
+## The signposts
+
+A signpost shows its arms to anyone standing near it, so think of what it shows as visible to visitors too, and
+nobody can erase a photograph of a display.
+
+A signpost receives only ready-made text for its arms (names, places, distances, messages and the weather), and keeps
+it in memory, not on storage. It sends the service its own ID, its software version and, after an unexpected
+restart, the reason for it. It keeps your Wi-Fi details to itself. Its optional presence sensor only turns the screens
+on and off: nothing about presence is stored or sent.
 
 ## Who receives data
 
 We share data only with companies that run the service for us:
 
-- **Google Cloud** hosts the service and database in London.
-- **Resend** delivers the sign-in emails. It receives your email address and the message containing the code, and
-  may process them outside the UK.
+- **Google Cloud** hosts the service and its database in London, UK.
+- **Google Workspace** delivers the sign-in emails, which contain your email address and the code.
+- **Open-Meteo**, a weather service, receives the centre of each town shown, rounded to about 10 km, to look up its
+  weather. It receives nothing else: no names, no IDs, nothing about who is there.
 
-Google Play handles downloading and testing the app under its own privacy policy. We may also disclose data if the
-law requires it. Connections between the app and the service are encrypted (HTTPS).
+Apple and Google handle downloading the app under their own privacy policies. We may also disclose data if the law
+requires it. Every connection between the app, the signposts and the service is encrypted (HTTPS).
+
+## Who can see what
+
+- **The signposts you chose** show your name, place, distance, time and weather there, and your messages.
+- **Your family's admins** manage the signposts and who appears on them, and see what the signposts show.
+- **Nobody else.** The people who run the service do not routinely look at any family's data, and the data is never
+  sold or passed on.
 
 ## Deleting your account and your rights
 
-You can't yet delete your account inside the app. Email signpost-support@guido4pas.com from the address you sign in
-with, and ask us to delete it. We will delete your account, email address, nickname and sessions within 30 days, and
-may first check that the request is from you.
+**Delete my account** on the app's home screen removes your account, your place, your messages and your sharing
+choices at once, and takes you off every signpost. Uninstalling the app alone does not delete your account. If you
+can't use the app, email signpost-support@guido4pas.com from the address you sign in with.
 
 You can use the same address to ask for a copy of your data, correct it, or object to or restrict how it is used. In
-the UK we use account data to provide the service you ask for, and security data for our legitimate interest in
-preventing abuse. You can complain to the Information Commissioner's Office at ico.org.uk.
+the UK we use your data to provide the service you ask for, with your consent for sharing your place, and security
+data for our legitimate interest in preventing abuse. You can complain to the Information Commissioner's Office at
+ico.org.uk.
 
 ## Children
 
-This test version is intended for adults aged 18 and over.
+The app is intended for adults aged 18 and over.
 
 ## Changes
 
-We will update this page before the app starts using location or collects anything else, and change the date above.
+We will update this page, and change the date above, before the app collects anything new or uses data in a new way.
 
 [Back to Family Signpost](FamilySignpost)

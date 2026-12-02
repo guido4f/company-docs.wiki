@@ -46,7 +46,9 @@
 - [Overview](FamilySignpost)
 - [Signpost guide](FamilySignpost-Guide)
 - [Phone setup](FamilySignpost-Phone-Setup)
-- [Privacy](FamilySignpostPrivacy)
+- [Privacy policy](SignpostLocatorPrivacy)
+- [Support](FamilySignpost-Support)
+- [How it's built](FamilySignpost-Architecture)
 
 ---
 

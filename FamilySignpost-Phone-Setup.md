@@ -1,67 +1,53 @@
 # Family Signpost: phone setup
 
-Your phone tells the signpost where you are. It reports only when you may have changed town (moved about 2 km, at most
-every 15 minutes), and otherwise once a day to say it's still there. Only the town (or country) is kept; see
-[Privacy](FamilySignpostPrivacy).
+Your phone tells the signposts which town you are in. Only the town (or country) leaves the phone; see the
+[privacy policy](SignpostLocatorPrivacy).
 
-The family administrator gives you a **setup QR code** (or a link). Scan it with your phone's camera, or open the link
-on the phone: the page that opens takes you through installing OwnTracks, connecting it, and the settings below, and
-tells you when it's working. The code works once, for a few days; if it has expired, ask for a new one.
+## Joining from an invitation
 
-Some older setup links contain your own password for the signpost service. If you were sent one of those, keep it to
-yourself and don't forward it.
+1. Someone in your family sends you an **invitation link**, or shows you its **QR code**.
+2. Install the free **Signpost** app from the App Store or Google Play.
+3. Open the link on your phone, or tap **Scan the QR code** in the app. Sign in with your email address: you are sent a
+   six-digit code.
+4. Confirm the name to show on the posts, and pick your **home town** (shown while you are paused).
+5. Choose what to share: **Approximate area** (the app picks a nearby town) or **Choose a place myself** (no location
+   permission needed). Joining never turns sharing on by itself.
 
-| Your phone | Use | Backup |
-| --- | --- | --- |
-| Android | OwnTracks (Google Play) | Not needed |
-| iPhone | OwnTracks (App Store) | An iPhone Shortcut, if your dot goes amber or you'd rather not install an app |
+Invitations work once, for 3 days. If yours has expired, ask for a new one: an admin can resend it from the app with
+**Send link**.
 
-## OwnTracks
+## Keeping your arm up to date
 
-1. Install **OwnTracks** from the App Store or Google Play. It is free and has no adverts or account.
-2. **iPhone only:** open OwnTracks, tap **ⓘ** then **Settings**, and turn on the option that allows **configuration by
-   URL or file**. Newer versions refuse setup links until you do, with the message "URI or file configuration not
-   allowed". You can turn it off again once connected.
-3. Tap your setup link on the phone, or scan the QR code with the camera. OwnTracks opens and configures itself.
-4. Allow location access, and change these settings so it can report in the background:
+- **Share now:** tap **Share** whenever you like. The app picks the nearest town and sends it.
+- **Keep my signpost up to date:** turn this on and the app checks the nearest town in the background a few times a
+  day, sending an update when your town changes. It needs location access **Always** (iPhone) or **Allow all the
+  time** (Android).
 
-**iPhone**
-- Settings > OwnTracks > Location: **Always**, with **Precise Location** on.
-- Settings > OwnTracks: **Background App Refresh** on.
-- Don't swipe OwnTracks away in the app switcher.
+If no update arrives for 24 hours, your place is deleted and your arm shows your home town in grey until the next one.
 
-**Android**
-- Location permission: **Allow all the time**.
-- Settings > Apps > OwnTracks > Battery: **Unrestricted** (not Optimised).
-- On Samsung, Xiaomi, OnePlus, Huawei and similar phones, also remove OwnTracks from any "sleeping apps" or battery saver
-  list. [dontkillmyapp.com](https://dontkillmyapp.com) has the steps for each make.
+To help background updates on **Android**, set Settings > Apps > Signpost > Battery to **Unrestricted**. On Samsung,
+Xiaomi, OnePlus, Huawei and similar phones, also remove Signpost from any "sleeping apps" list.
+[dontkillmyapp.com](https://dontkillmyapp.com) has the steps for each make. On **iPhone**, leave Background App
+Refresh on for Signpost.
 
-5. In OwnTracks, tap the upload button once. Your arm on the signposts updates at their next check, within the hour
-   (straight away if someone presses a signpost's button for two seconds).
+## Messages and status
 
-OwnTracks uses very little battery: it relies on the phone's own "significant location change" signals rather than
-GPS tracking.
+From **Messages** in the app you can:
 
-## iPhone Shortcut (no app)
+- set a **status** on your own arm, such as "Running late" or "On holiday 🌴", for a set time;
+- post a **family message**, such as "Happy birthday 🎂", that every arm shows in turn.
 
-If you'd rather not install OwnTracks, or your iPhone stops reporting when it sits still for days, a Shortcut can
-send your location instead. The administrator sends you the exact details (the address and your personal password
-line); the steps are:
+There is a choice of 16 emoji that the posts can draw. Messages reach the posts within 10 minutes, and each person
+can post a limited number a day.
 
-1. In the **Shortcuts** app, make a new shortcut called "Signpost".
-2. Add **Get Current Location**.
-3. Add **Get Contents of URL**, with the address you were sent, method **POST**, the **Authorization** header you were
-   sent, and a JSON body with three fields: `_type` = `location` (text), `lat` = Current Location's Latitude (number),
-   `lon` = Current Location's Longitude (number).
-4. Run it once by hand and choose **Always Allow** for location.
-5. In the **Automation** tab, add **Charger > Is Connected > Run Immediately**, running the Signpost shortcut. If you
-   don't charge at a regular time, add a **Time of Day** automation too.
+## Pausing and leaving
 
-Test it with the phone locked before relying on it.
+- **Pause sharing** in the app: your place is deleted at once and your arm shows your home town.
+- **Delete my account**, on the home screen, removes everything about you and takes you off every post.
 
-## Pausing
+## OwnTracks (older setup)
 
-To stop reporting for a while, either ask the administrator to pause you (your arm shows your home town in grey) or, in
-OwnTracks, switch the monitoring mode to **Quiet** or **Manual**. Turn it back to **Significant** to resume.
+Some family members report through the free OwnTracks app instead of the Signpost app. An admin can move them to the
+app at any time with **Send link**. Their privacy is covered on a [separate page](FamilySignpostPrivacy).
 
 [Back to Family Signpost](FamilySignpost)

@@ -1,7 +1,8 @@
 # Family Signpost: privacy
 
-This page covers phones reporting through OwnTracks. The phone app has its own
-[privacy policy](SignpostLocatorPrivacy).
+This page covers the older way of reporting: phones running the OwnTracks app. Most people now use the Signpost app,
+which is covered by the [Signpost app privacy policy](SignpostLocatorPrivacy). An admin can move an OwnTracks person to
+the app at any time.
 
 The signpost exists to show family members roughly where each other are. It is designed to know as little as possible
 to do that.
@@ -57,6 +58,6 @@ individually.
 
 ## Contact
 
-Questions or requests go to the family administrator.
+Questions or requests go to your family's admin, or to signpost-support@guido4pas.com.
 
 [Back to Family Signpost](FamilySignpost)
