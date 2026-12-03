@@ -75,8 +75,9 @@ Posts are deliberately simple. They never see accounts, coordinates or settings:
 text** for each arm (name, place, distance, a freshness dot, the local time and weather), plus any messages, the
 brightness and the layout.
 
-- **Polling:** a post asks for its arms at least every 10 minutes, and sooner when something is due to change (a
-  message starting or ending, night dimming). Responses carry an ETag, so an unchanged display costs almost nothing.
+- **Polling:** a post asks for its arms about every 10 minutes, and sooner when something is due to change (a
+  message starting or ending, night dimming). Each post adds a fixed delay of its own, up to a minute, so posts
+  don't all ask at the same moment. Responses carry an ETag, so an unchanged display costs almost nothing.
 - **Arranging arms:** with no more people than arms, each person has an arm of their own. With more people than arms,
   everyone goes round every arm, a turn at a time (30 minutes by default, set per post).
 - **Designs:** both sides, one side, alternating, or tall "beach hut" doors. Each arm's screen can be rotated in any of
