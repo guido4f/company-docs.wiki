@@ -10,8 +10,8 @@ to do that.
 ## What is collected
 
 When your phone reports, it sends its position (latitude and longitude) and the time. The service immediately
-snaps the position to the nearest town (or to a country, if you've chosen country level) and **discards the
-coordinates**. They are never stored, never written to logs and never sent to a signpost.
+snaps the position to the nearest town or village of at least 1,000 people (or to a country, if you've chosen
+country level) and **discards the coordinates**. They are never stored, never written to logs and never sent to a signpost.
 
 ## What is stored
 

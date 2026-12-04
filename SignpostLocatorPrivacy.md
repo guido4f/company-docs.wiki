@@ -10,8 +10,8 @@ uses, and the family signposts it sets up. People who report through the OwnTrac
 
 ## The short version
 
-- Your **precise position never leaves your phone.** The app picks the nearest town on the phone and sends only that
-  town (or just the country, if you choose).
+- Your **precise position never leaves your phone.** The app picks the nearest town on the phone (a town or village
+  of at least 1,000 people) and sends only that town (or just the country, if you choose).
 - The service keeps **only your latest update**, with **no history**. It is deleted after 24 hours without a fresh
   one, or at once when you pause.
 - Sharing is **off until you turn it on**, and you choose which signposts may show you.
