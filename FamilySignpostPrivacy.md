@@ -48,7 +48,7 @@ are in it.
 - **Country level:** only the country is ever stored or shown.
 - **Delay:** a new place appears on the signposts only after a set number of hours.
 - **Pause:** your arm shows your home town until you resume.
-- **Removal:** ask the administrator to delete you; your record is erased and you are taken off every arm.
+- **Removal:** ask an admin to remove you (in the app, or the admin page); your record is erased and you are taken off every arm.
 
 ## Where it runs
 

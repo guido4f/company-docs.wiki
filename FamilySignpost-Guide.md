@@ -26,6 +26,13 @@ it: in the Signpost app (**Join an invitation**) or with their phone's camera. O
 message, or send the QR code itself (**Send this QR code**) by email or WhatsApp. An invitation works once, for 3
 days.
 
+**Changing who's on a post:** tap **Who's on it** on the post (Family screen). Put people on or take them off, and
+drag to change the order: the first is arm 1. With more people than arms, some share an arm and take turns.
+
+**Removing someone:** on the Family screen, tap the remove button next to their name. They come off every post and
+their place is deleted; if they use the app, they keep their account. Admins are removed the same way, from the
+Admins list. A family always keeps at least one admin.
+
 If the app says a setup code is out of date, the post has restarted and shows a new one: scan that.
 
 ## A post that was set up for you
