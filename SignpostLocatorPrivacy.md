@@ -45,8 +45,9 @@ so nothing about you lingers in one.
 
 - **Share now:** when you tap Share, the app asks for your approximate location, picks the nearest town on the phone
   and sends only that town.
-- **Keep my signpost up to date (optional):** if you turn this on, the app checks the nearest town in the background a
-  few times a day. It sends an update only when your town has changed or your last update is about to expire. This
+- **Keep my signpost up to date (optional):** offered as the recommended choice when you set up sharing, and a switch
+  on the home screen afterwards. If you choose it, the app checks the nearest town in the background a few times a
+  day. It sends an update only when your town has changed or your last update is about to expire. This
   needs "Always" (iPhone) or "Allow all the time" (Android) location permission. You can turn it off in the app or in
   your phone's settings at any time.
 - **Choose a place myself:** you can pick a town by hand, with no location permission at all.

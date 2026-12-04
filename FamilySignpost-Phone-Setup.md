@@ -19,9 +19,10 @@ Invitations work once, for 3 days. If yours has expired, ask for a new one: an a
 ## Keeping your arm up to date
 
 - **Share now:** tap **Share** whenever you like. The app picks the nearest town and sends it.
-- **Keep my signpost up to date:** turn this on and the app checks the nearest town in the background a few times a
-  day, sending an update when your town changes. It needs location access **Always** (iPhone) or **Allow all the
-  time** (Android).
+- **Keep my signpost up to date:** the recommended choice when you first set up sharing (under **How often**), or the
+  switch on the home screen. The app checks the nearest town in the background a few times a day, sending an update
+  when your town changes. It needs location access **Always** (iPhone) or **Allow all the time** (Android), which
+  the phone asks for when you press **Start sharing**. Choose **Only when I tap Share** if you'd rather not.
 
 If no update arrives for 24 hours, your place is deleted and your arm shows your home town in grey until the next one.
 
