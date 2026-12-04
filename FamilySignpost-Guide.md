@@ -21,6 +21,11 @@ Everything you need to set up a signpost at home and keep it running.
 Whoever sets up the first post creates the family and becomes its admin. Being an admin doesn't put you on the
 posts: that's step 6.
 
+**Inviting people:** on the Family screen, tap **Invite**. If they're with you, tap **Show a QR code** and they scan
+it: in the Signpost app (**Join an invitation**) or with their phone's camera. Otherwise **Share the link** by
+message, or send the QR code itself (**Send this QR code**) by email or WhatsApp. An invitation works once, for 3
+days.
+
 If the app says a setup code is out of date, the post has restarted and shows a new one: scan that.
 
 ## A post that was set up for you
