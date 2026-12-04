@@ -10,13 +10,18 @@ Everything you need to set up a signpost at home and keep it running.
    A new post then shows **Set me up with the Signpost app** and a QR code.
 3. **Install the Signpost app**, sign in with your email address (you are sent a code), and tap **Set up a
    signpost**. Scan the QR code on the post.
-4. **Wi-Fi:** the app talks to the post over Bluetooth and lists the networks it can see. Pick yours and type its
-   password. The password goes straight to the post, never to the service. The post needs a **2.4 GHz** network;
-   most routers offer one alongside 5 GHz, often under the same name.
+4. **Wi-Fi:** the app talks to the post over Bluetooth and lists the networks it can see. Tap yours and type its
+   password (the eye button shows what you typed). If it's wrong, the app asks again. The password goes straight to
+   the post, never to the service. The post needs a **2.4 GHz** network; most routers offer one alongside 5 GHz,
+   often under the same name.
 5. **Name the post.** Its town is suggested from where your phone is, with **Change** to pick another.
-6. **Invite people** from the app, and choose a design. The arms fill in as people join and share.
+6. **Put yourself on it** if you want to appear on it (Family screen, **Put me on this signpost**), **invite
+   people**, and choose a design. The arms fill in as people join and share.
 
-Whoever sets up the first post creates the family and becomes its admin.
+Whoever sets up the first post creates the family and becomes its admin. Being an admin doesn't put you on the
+posts: that's step 6.
+
+If the app says a setup code is out of date, the post has restarted and shows a new one: scan that.
 
 ## A post that was set up for you
 
