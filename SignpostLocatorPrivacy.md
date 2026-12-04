@@ -1,6 +1,6 @@
 # Signpost app: privacy policy
 
-Last updated: 2 December 2026
+Last updated: 4 December 2026
 
 This policy covers the **Signpost** app for iPhone and Android (listed in testing as Signpost Locator), the service it
 uses, and the family signposts it sets up. People who report through the OwnTracks app instead are covered by a
@@ -50,6 +50,8 @@ so nothing about you lingers in one.
   needs "Always" (iPhone) or "Allow all the time" (Android) location permission. You can turn it off in the app or in
   your phone's settings at any time.
 - **Choose a place myself:** you can pick a town by hand, with no location permission at all.
+- **At sea:** more than 50 km from any town, the app sends "At sea" instead of a town, and nothing about where at
+  sea. The signposts then show "At sea" with no distance, direction or weather.
 
 ## Camera and Bluetooth
 
@@ -97,6 +99,11 @@ You can use the same address to ask for a copy of your data, correct it, or obje
 the UK we use your data to provide the service you ask for, with your consent for sharing your place, and security
 data for our legitimate interest in preventing abuse. You can complain to the Information Commissioner's Office at
 ico.org.uk.
+
+If you live in the European Union, the EU General Data Protection Regulation gives you the same rights, on the same
+legal bases. You can complain to the data protection authority where you live: in France the CNIL (cnil.fr), in
+Greece the Hellenic Data Protection Authority (dpa.gr). Your data is stored in the UK, which the EU recognises as
+protecting personal data to its standard.
 
 ## Children
 
