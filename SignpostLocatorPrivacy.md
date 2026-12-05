@@ -1,6 +1,6 @@
 # Signpost app: privacy policy
 
-Last updated: 4 December 2026
+Last updated: 5 December 2026
 
 This policy covers the **Signpost** app for iPhone and Android (listed in testing as Signpost Locator), the service it
 uses, and the family signposts it sets up. People who report through the OwnTracks app instead are covered by a
@@ -32,6 +32,8 @@ uses, and the family signposts it sets up. People who report through the OwnTrac
 | Invitations | To let someone join your family | They work once and expire after 3 days |
 | Sign-in code | To check that the email address is yours | Works once, for 10 minutes; stored only as a one-way fingerprint |
 | Session: created, last used and expiry times | To keep your phone signed in | Until you sign out; otherwise it expires after 90 days without use |
+| Admins only: a notification token for each phone you use the app on | To tell you when someone in your family has stopped updating, and when they start again | Until you sign out on that phone, it stops working, or you delete your account |
+| When your family's admins were last told you had stopped updating | So they are told only once | Until your next update or pause |
 | Internet (IP) address | To limit repeated sign-in attempts and run the service securely | In memory for limiting attempts; our hosting provider may also keep it in its request logs for a limited time |
 
 From your place, the service works out the distance and compass direction to each signpost, for the display. It
@@ -77,6 +79,9 @@ We share data only with companies that run the service for us:
 
 - **Google Cloud** hosts the service and its database in London, UK.
 - **Google Workspace** delivers the sign-in emails, which contain your email address and the code.
+- **Google Firebase Cloud Messaging** delivers notifications to admins' phones (through Apple's push service on
+  iPhone). A notification contains a person's name on the signposts and a sentence such as "Nothing from Zoe's
+  phone for a day"; never a place.
 - **Open-Meteo**, a weather service, receives the centre of each town shown, rounded to about 10 km, to look up its
   weather. It receives nothing else: no names, no IDs, nothing about who is there.
 
@@ -86,7 +91,9 @@ requires it. Every connection between the app, the signposts and the service is 
 ## Who can see what
 
 - **The signposts you chose** show your name, place, distance, time and weather there, and your messages.
-- **Your family's admins** manage the signposts and who appears on them, and see what the signposts show.
+- **Your family's admins** manage the signposts and who appears on them, and see what the signposts show. If you are
+  sharing but your phone sends nothing for a day, they get a notification saying so (not where you were), and
+  another when updates start again. Pausing sends none.
 - **Nobody else.** The people who run the service do not routinely look at any family's data, and the data is never
   sold or passed on.
 
