@@ -50,6 +50,7 @@ The setup network stays open for 10 minutes. If it times out, unplug the post an
 
 | Hold for | What happens |
 | --- | --- |
+| A quick tap | **Next person:** when more people than arms share the post, everyone moves along one arm, so someone who was waiting comes on. If the screens were off, a tap just turns them on |
 | 2 seconds, then release | The **diagnostics screen** for a minute: Wi-Fi network and signal, the last update, the software version and the post's ID. The post also checks for news at once |
 | 5 seconds | Opens the **Wi-Fi setup network** again, for a new router or a changed password |
 | 10 seconds | **Factory reset:** forgets the Wi-Fi and the family, ready to be set up again from the app |
