@@ -7,7 +7,8 @@ if they prefer) and how far away that is, over a picture of the weather there. W
 them. Family members can also post short messages to the signposts, such as "Happy birthday 🎂" or "Running late".
 
 It began as a family project: a post for each household, built for Christmas 2026. The free **Signpost** app for
-iPhone and Android sets up the posts and keeps them up to date.
+iPhone and Android sets up the posts, keeps them up to date and shows your family's signpost on your phone, with or
+without a post.
 
 ## How it works
 
@@ -18,20 +19,17 @@ iPhone and Android sets up the posts and keeps them up to date.
 3. **The posts show ready-made text.** Each post asks the service for the lines to draw on its arms, at least every
    10 minutes, and redraws an arm only when its text changes.
 
-You choose whether to share, which posts may show you, and town or country level. You can pause at any time.
+You choose whether to share, which signposts may show you, and town or country level. You can pause at any time.
 
 ## What the arms show
 
 - **Name, town and distance**, in miles or kilometres as each household prefers.
 - **The local time and weather** where the person is.
-- **A small dot** saying how fresh the place is:
-
-| Dot | Meaning |
-| --- | --- |
-| White | A recent update |
-| Amber | The update is getting old, and the place shown may be out of date |
-| Grey | Paused, not yet set up, or no recent update: the person's home town is shown instead |
-
+- **How fresh it is.** A recent update needs no mark. An older one carries its age in an amber pill ("15 h"). If
+  someone is paused, or nothing has come for a day, their arm turns to wood and says **Home**, with their home town.
+- **A spare arm** can show the weather where the post is.
+- **In the app:** every family has a signpost on the phone too, with everyone on it. Family viewers can follow it
+  without sharing anything.
 - **Status and messages:** a short status on your own arm ("On holiday 🌴"), or a family message that every arm
   shows in turn for a while.
 - **Designs:** arms on both sides of the post, all on one side, or tall "beach hut" doors, chosen in the app.

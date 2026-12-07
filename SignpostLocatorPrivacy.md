@@ -15,6 +15,8 @@ uses, and the family signposts it sets up. People who report through the OwnTrac
 - The service keeps **only your latest update**, with **no history**. It is deleted after 24 hours without a fresh
   one, or at once when you pause.
 - Sharing is **off until you turn it on**, and you choose which signposts may show you.
+- Every family has a **family signpost** in the app, which everyone in the family can see, including family viewers.
+  If you were already sharing when it arrived, you are on it: the app tells you, and you can take yourself off.
 - **No adverts, no analytics, no tracking.** Your data is never sold.
 - You can **delete your account in the app** at any time.
 
@@ -23,17 +25,19 @@ uses, and the family signposts it sets up. People who report through the OwnTrac
 | Data | Why | How long it is kept |
 | --- | --- | --- |
 | Email address | To send sign-in codes and find your account | Until you delete your account |
-| Nickname and the name shown on the posts | To show in the app and on the signposts | Until you change it or delete your account |
-| Your home town | Shown on your arm while you are paused or have no recent update | Until you change it or delete your account |
+| Nickname and the name shown on the signposts | To show in the app and on the signposts | Until you change it or delete your account |
+| Your home town (viewers: only if you give one) | Shown on your arm while you are paused or have no recent update, and used to measure distances on the family signpost when you have none | Until you change it or delete your account |
 | Your latest place: a town (or country) and when it was observed | To show on the signposts you chose | Replaced by your next update; deleted after 24 hours without one, or when you pause |
 | Your sharing choices (on or off, town or country, which signposts) and the version of this policy you agreed to | To show you only where you agreed | Until you change them or delete your account |
 | Your status and family messages: the text, emoji, your first name and when it shows | To show on your family's signposts | Deleted a day after it was sent, or when it ends if that is later |
-| Family membership and role (admin, or family and friends) | To run your family's signposts | Until you leave the family or delete your account |
+| Family membership and role (admin, family member or family viewer) | To run your family's signposts | Until you leave the family or delete your account |
 | Invitations | To let someone join your family | They work once and expire after 3 days |
+| Your name and when you became able to see the family signpost | So everyone on it knows who can see it | Shown for 14 days; only the last five are kept; removed if you are removed or delete your account |
 | Sign-in code | To check that the email address is yours | Works once, for 10 minutes; stored only as a one-way fingerprint |
 | Session: created, last used and expiry times | To keep your phone signed in | Until you sign out; otherwise it expires after 90 days without use |
-| Admins only: a notification token for each phone you use the app on | To tell you when someone in your family has stopped updating, and when they start again | Until you sign out on that phone, it stops working, or you delete your account |
-| When your family's admins were last told you had stopped updating | So they are told only once | Until your next update or pause |
+| A notification token for each Android phone that allows the app's notifications | To tell you when your own phone has stopped updating, to tell admins when someone's has (and when it starts again), and to bring you family messages if you ask | Until you sign out on that phone, it stops working, or you delete your account |
+| Whether you want family messages as notifications, and whether the app is set to update by itself | To send only what you asked for, and to tell you only if updates were expected | Until you change them or delete your account |
+| When you, and your family's admins, were last told you had stopped updating | So it is said only once | Until your next update or pause |
 | Internet (IP) address | To limit repeated sign-in attempts and run the service securely | In memory for limiting attempts; our hosting provider may also keep it in its request logs for a limited time |
 
 From your place, the service works out the distance and compass direction to each signpost, for the display. It
@@ -47,8 +51,8 @@ so nothing about you lingers in one.
 
 - **Share now:** when you tap Share, the app asks for your approximate location, picks the nearest town on the phone
   and sends only that town.
-- **Keep my signpost up to date (optional):** offered as the recommended choice when you set up sharing, and a switch
-  on the home screen afterwards. If you choose it, the app checks the nearest town in the background a few times a
+- **Keep my signposts up to date (optional):** offered as the recommended choice when you set up sharing, and a
+  switch on the app's Me tab afterwards. If you choose it, the app checks the nearest town in the background a few times a
   day, and on iPhone also when iOS tells it the phone has moved a long way (iOS works this out from the mobile
   network; the app gets no route, only a chance to check). It sends an update only when your town has changed or
   your last update is about to expire. This
@@ -71,8 +75,8 @@ A signpost shows its arms to anyone standing near it, so think of what it shows 
 nobody can erase a photograph of a display.
 
 A signpost receives only ready-made text for its arms (names, places, distances, messages and the weather), and keeps
-it in memory, not on storage. It sends the service its own ID, its software version and, after an unexpected
-restart, the reason for it. It keeps your Wi-Fi details to itself. Its optional presence sensor only turns the screens
+it in memory, not on storage. It sends the service its own ID, its software version and kind of board, how strong
+its Wi-Fi signal is and, after an unexpected restart, the reason for it. It keeps your Wi-Fi details to itself. Its optional presence sensor only turns the screens
 on and off: nothing about presence is stored or sent.
 
 ## Who receives data
@@ -81,9 +85,9 @@ We share data only with companies that run the service for us:
 
 - **Google Cloud** hosts the service and its database in London, UK.
 - **Google Workspace** delivers the sign-in emails, which contain your email address and the code.
-- **Google Firebase Cloud Messaging** delivers notifications to admins' phones (through Apple's push service on
-  iPhone). A notification contains a person's name on the signposts and a sentence such as "Nothing from Zoe's
-  phone for a day"; never a place.
+- **Google Firebase Cloud Messaging** delivers notifications (Android for now). One about a phone that has stopped
+  updating contains a person's name on the signposts and a sentence such as "Nothing from Zoe's phone for a day";
+  never a place. One for a family message contains the sender's name and the message.
 - **Open-Meteo**, a weather service, receives the centre of each town shown, rounded to about 10 km, to look up its
   weather. It receives nothing else: no names, no IDs, nothing about who is there.
 
@@ -95,16 +99,19 @@ requires it. Every connection between the app, the signposts and the service is 
 - **The signposts you chose** show your name, place, distance, time and weather there, and your messages.
 - **The people on those signposts, in the app**, see what the signpost shows, all at once, with when your phone last
   updated.
-- **Your family's admins** manage the signposts and who appears on them, and see what the signposts show. If you are
-  sharing but your phone sends nothing for a day, they get a notification saying so (not where you were), and
-  another when updates start again. Pausing sends none.
+- **Everyone in your family** can see the family signpost: admins, members and family viewers. A viewer sees only
+  that one, and is never on it. Distances on it are measured from whoever is looking. When someone new can see it,
+  everyone on it is told.
+- **Your family's admins** manage the signposts and who appears on them, and see what the signposts show and how
+  fresh each person's update is. If you are sharing but your phone sends nothing for a day, they get a notification
+  saying so (not where you were), and another when updates start again. Pausing sends none.
 - **Nobody else.** The people who run the service do not routinely look at any family's data, and the data is never
   sold or passed on.
 
 ## Deleting your account and your rights
 
-**Delete my account** on the app's home screen removes your account, your place, your messages and your sharing
-choices at once, and takes you off every signpost. Uninstalling the app alone does not delete your account. If you
+**Delete my account**, at the bottom of the app's Me tab, removes your account, your place, your messages and your
+sharing choices at once, and takes you off every signpost. Uninstalling the app alone does not delete your account. If you
 can't use the app, email signpost-support@guido4pas.com from the address you sign in with.
 
 You can use the same address to ask for a copy of your data, correct it, or object to or restrict how it is used. In

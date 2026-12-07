@@ -11,9 +11,9 @@ if it has expired.
 **My invitation has expired.**
 Invitations work once, for 3 days. Ask an admin in your family to send you a new one from the app.
 
-**My arm shows my home town in grey.**
-You are paused, or no update has arrived for 24 hours. Tap **Share** in the app, or turn on **Keep my signpost up to
-date**. On Android, check that battery optimisation isn't stopping the app; see
+**My arm says "Home" with my home town, not where I am.**
+You are paused, or no update has arrived for 24 hours. On the app's **Me** tab, tap **Share my town now**, or turn on
+**Keep my signposts up to date**. On Android, check that battery optimisation isn't stopping the app; see
 [Phone setup](FamilySignpost-Phone-Setup).
 
 **The QR code won't scan.**
@@ -27,9 +27,13 @@ It needs a 2.4 GHz network. Most routers provide one; check your router's settin
 Unplug it for ten seconds and plug it back in. The [Signpost guide](FamilySignpost-Guide) explains what each screen
 means and what the button does.
 
+**What can a family viewer see?**
+The family signpost in the app (each person's town, time and weather there) and the family's messages. Not the posts
+at home. A viewer is never shown and shares nothing.
+
 **How do I stop sharing, or delete my account?**
-**Pause sharing** in the app deletes your place at once. **Delete my account**, on the app's home screen, removes
-everything about you. See the [privacy policy](SignpostLocatorPrivacy).
+On the app's **Me** tab, **Pause sharing** deletes your place at once, and **Delete my account** removes everything
+about you. See the [privacy policy](SignpostLocatorPrivacy).
 
 **Can I ask for a copy of my data?**
 Yes. Email us from the address you sign in with.

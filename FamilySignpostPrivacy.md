@@ -19,7 +19,7 @@ For each person, one record holding:
 
 - the name shown on the arms and your home town;
 - the town or country you were last in, and when;
-- roughly when your phone last reported (to the hour, for the freshness dot);
+- roughly when your phone last reported (to the hour, to show how fresh your place is);
 - your privacy choices (town or country level, any delay, paused or not);
 - a one-way fingerprint of your personal password, never the password itself.
 
@@ -32,8 +32,11 @@ places.
 
 ## Who can see it
 
-- **The signposts** see only the ready-made text for their arms: name, town or country, distance and the dot, plus
-  the local time and weather there.
+- **The signposts** see only the ready-made text for their arms: name, town or country, distance and how fresh it
+  is, plus the local time and weather there.
+- **Your family, in the Signpost app:** everyone in it, including family viewers (who see but are never shown), can
+  see the same on the family signpost. If you would rather your town weren't shown there, ask to be paused, or move to
+  the Signpost app, where you choose which signposts may show you.
 - **The family administrator** can see the same records through an admin tool.
 - Nobody else. The service has no public pages, no sharing, no analytics and no adverts, and the data is never sold or
   passed to anyone.

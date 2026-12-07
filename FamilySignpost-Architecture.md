@@ -32,7 +32,7 @@ flowchart LR
 
 | Part | What it is | What it does |
 | --- | --- | --- |
-| **App** | Flutter, for iPhone and Android | Sign-in, sharing, messages, setting up posts, family admin |
+| **App** | Flutter, for iPhone and Android | Sign-in, sharing, the family signpost, messages, setting up posts, family admin |
 | **Service** | Go on Google Cloud Run, Firestore database, London region | Accounts, families, places, messages, building each post's display |
 | **Signpost** | ESP32-S3 microcontroller driving six 1.9-inch colour screens | Polls for its arms and draws them; optional presence sensor |
 
@@ -56,8 +56,11 @@ both battery use and the data sent to a minimum.
 
 ## Families, roles and invitations
 
-- **Families** own posts and people. Whoever sets up the first post creates the family and is its primary admin.
-- **Roles:** admins manage posts, people and designs; family and friends control only their own sharing.
+- **Families** own posts and people. Whoever starts the family, or sets up its first post, is its primary admin.
+- **Roles:** admins manage people, roles, posts and designs; family members control their own sharing; family viewers
+  see the family signpost and are never on one.
+- **The family signpost** is made for every family and lives only in the app: an arm for everyone but its viewers, no
+  limit and no turns, with distances worked out from whoever is looking.
 - **Invitations** are single-use links (also shown as QR codes) that expire after 3 days. A new admin joining a family
   that already has one waits 48 hours unless an existing admin approves, which protects a family if one admin account
   is taken over.
@@ -73,11 +76,12 @@ the phone's secure storage (Keychain or Android Keystore), which expires after 9
 ## The display: decided on the server
 
 Posts are deliberately simple. They never see accounts, coordinates or settings: each poll returns **ready-made
-text** for each arm (name, place, distance, a freshness dot, the local time and weather), plus any messages, the
-brightness and the layout.
+text** for each arm (name, place, distance, how old it is, the local time and weather), plus any messages, the weather
+where the post stands (for a spare arm), the brightness and the layout.
 
 - **Polling:** a post asks for its arms about every 10 minutes, and sooner when something is due to change (a
-  message starting or ending, night dimming). Each post adds a fixed delay of its own, up to a minute, so posts
+  message starting or ending, night dimming). While an admin has a post's page open in the app, it asks every 15
+  seconds for five minutes, so changes can be checked there and then. Each post adds a fixed delay of its own, up to a minute, so posts
   don't all ask at the same moment. Responses carry an ETag, so an unchanged display costs almost nothing.
 - **Arranging arms:** with no more people than arms, each person has an arm of their own. With more people than arms,
   everyone goes round every arm, a turn at a time (30 minutes by default, set per post).

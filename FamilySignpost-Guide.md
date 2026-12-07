@@ -8,37 +8,59 @@ Everything you need to set up a signpost at home and keep it running.
    to read out of direct sunlight.
 2. **Plug it in.** For two seconds every arm shows a coloured test pattern: a quick check that every screen works.
    A new post then shows **Set me up with the Signpost app** and a QR code.
-3. **Install the Signpost app**, sign in with your email address (you are sent a code), and tap **Set up a
-   signpost**. Scan the QR code on the post.
+3. **Install the Signpost app** and tap **Start a family**, or sign in with your email address (you are sent a code).
+   Then tap **Set up a signpost** (once you have a family: **Add a signpost** on the **Family** tab) and scan the QR
+   code on the post.
 4. **Wi-Fi:** the app talks to the post over Bluetooth and lists the networks it can see. Tap yours and type its
    password (the eye button shows what you typed). If it's wrong, the app asks again. The password goes straight to
    the post, never to the service. The post needs a **2.4 GHz** network; most routers offer one alongside 5 GHz,
    often under the same name.
 5. **Name the post.** Its town is suggested from where your phone is, with **Change** to pick another.
-6. **Put yourself on it** if you want to appear on it (Family screen, **Put me on this signpost**), **invite
-   people**, and choose a design. The arms fill in as people join and share.
+6. **Who it shows:** choose the people for its arms (**Put me on it** adds you), or skip this for now.
+7. **How it's built,** then **Check the screens:** **Show arm numbers** puts a number on each arm. If a screen is
+   upside down, tap that arm in the drawing to turn it, then **They all look right**.
 
-Whoever sets up the first post creates the family and becomes its admin. Being an admin doesn't put you on the
-posts: that's step 6.
+Whoever sets up the first post creates the family and becomes its admin. Being an admin doesn't put you on a post
+unless you choose to be. The first check can take up to 10 minutes; after that, while you're on the post's page,
+changes show in seconds.
 
-**Inviting people:** on the Family screen, tap **Invite**. If they're with you, tap **Show a QR code** and they scan
-it: in the Signpost app (**Join an invitation**) or with their phone's camera. Otherwise **Share the link** by
-message, or send the QR code itself (**Send this QR code**) by email or WhatsApp. An invitation works once, for 3
-days.
+## The family and its signpost
 
-**Changing who's on a post:** tap **Who's on it** on the post (Family screen). Put people on or take them off, and
-drag to change the order: the first is arm 1. With more people than arms, some share an arm and take turns.
+Every family also has a **family signpost** that lives only in the app, named after the family, so you can start
+without a post. Everyone in the family has an arm on it, except viewers, and it never runs out of arms. Distances on
+it are measured from whoever is looking. An arm shows someone's home town until they share with it.
 
-**Removing someone:** on the Family screen, tap the remove button next to their name. They come off every post and
-their place is deleted; if they use the app, they keep their account. Admins are removed the same way, from the
-Admins list. A family always keeps at least one admin.
+Each person has one of three roles, set by an admin:
+
+| Role | What they can do |
+| --- | --- |
+| Family member | Be on the signposts once they choose to share, see them, set a status and send family messages |
+| Family viewer | See the family signpost and send family messages. Never shown, and nothing to share |
+| Admin | Run the family: people, roles and signposts. Can share too |
+
+**Inviting people:** on the **Family** tab, tap **Invite**, type their name and choose their role and which posts may
+show them. Then **Send the invitation** by message, **Show a QR code** if they're with you (they scan it with **Join my
+family** in the app, or with their phone's camera), or **Share just the code**. An invitation works once, for 3 days.
+
+**Looking after it:** the top of the **Family** tab lists anything that needs attention, such as a quiet phone, a post
+that's offline or an invitation about to end, each with its fix.
+
+**Changing who's on a post:** tap the post on the **Family** tab. Tap an arm to change who's on it, or choose **By
+direction**, **By distance** or **My order** (where you can put people on, take them off and drag them: the first is
+arm 1). With more people than arms, some share an arm and take turns.
+
+**A post's settings** are on the same page: its name and town, miles or kilometres, time zone, night dimming and
+brightness, how long each turn lasts, when the screens switch off, the weather on a spare arm, and its design.
+
+**Removing someone:** on the **Family** tab, tap their name, then **Remove**. They come off every signpost and their
+place is deleted; if they use the app, they keep their account. A family always keeps at least one admin.
 
 If the app says a setup code is out of date, the post has restarted and shows a new one: scan that.
 
 ## A post that was set up for you
 
-Some posts arrive already paired with a family. If one shows **Join Wi-Fi / Signpost-Setup**, connect it to your Wi-Fi
-from your phone's browser:
+Some posts arrive already paired with a family. If one says **No Wi-Fi** or **Choosing Wi-Fi**, connect it to your
+Wi-Fi from your phone's browser:
 
 - On your phone, open Wi-Fi settings and join the network **Signpost-Setup**.
 - A setup page opens by itself (if it doesn't, open a browser and go to any web address).
@@ -51,32 +73,44 @@ The setup network stays open for 10 minutes. If it times out, unplug the post an
 | Hold for | What happens |
 | --- | --- |
 | A quick tap | **Next person:** when more people than arms share the post, everyone moves along one arm, so someone who was waiting comes on. If the screens were off, a tap just turns them on |
-| 2 seconds, then release | The **diagnostics screen** for a minute: Wi-Fi network and signal, the last update, the software version and the post's ID. The post also checks for news at once |
+| 2 seconds, then release | The **diagnostics screen** for a minute: "All good", or what's wrong and what to do, then the Wi-Fi network and signal, the last update, the software version and the post's ID. The post also checks for news at once |
 | 5 seconds | Opens the **Wi-Fi setup network** again, for a new router or a changed password |
 | 10 seconds | **Factory reset:** forgets the Wi-Fi and the family, ready to be set up again from the app |
 
 ## What the screens mean
 
+When something is wrong, the first arm says what and the second says what to do.
+
 | The first arm says | Meaning | What to do |
 | --- | --- | --- |
-| Setting up | Starting up | Wait a few seconds |
-| Set me up with the Signpost app | A new or reset post | Follow "Setting it up with the app" |
-| Join Wi-Fi / Signpost-Setup | The post can't reach a known Wi-Fi network | Follow "A post that was set up for you" |
-| Connecting... | On Wi-Fi, waiting for the first update | Wait a minute; if it stays, check your internet connection |
-| Needs re-pairing | The family service no longer recognises this post | Ask your family's admin |
+| Starting up... | Starting up | Wait a few seconds |
+| Scan me with the Signpost app (and steps 1 to 3 on the next arms) | A new or reset post | Follow "Setting it up with the app" |
+| No Wi-Fi | The post can't find its Wi-Fi network | Check the router; to choose another network, hold the button for 5 seconds |
+| Choosing Wi-Fi | The Wi-Fi setup network is open | Follow "A post that was set up for you" |
+| Connecting... | On Wi-Fi, waiting for the first update | Wait a minute |
+| Can't reach the service | On Wi-Fi, but the internet may be down | Check your internet connection; the post keeps trying |
+| This signpost isn't linked to a family | The family service no longer recognises this post | Hold the button for 10 seconds and set it up again from the app |
 
-Each arm shows the local time and temperature (°C) where that person is, over a picture of their weather for the
-current hour: a blue sky with the sun, a night sky with the moon and stars, rain, cloud, fog, snow, or a stormy sky
-with lightning. During a thunderstorm the arm flashes now and then, but not while the post is dimmed for the night.
-People shown at country level get the time only, as one country can have many kinds of weather.
+Each arm shows the name, the place, the distance, and the local time and temperature (°C) where that person is, over
+a picture of their weather for the current hour: a blue sky with the sun, a night sky with the moon and stars, rain,
+cloud, fog, snow, or a stormy sky with lightning. During a thunderstorm the arm flashes now and then, but not while the
+post is dimmed for the night. People shown at country level get the time only, as one country can have many kinds of
+weather. Place names keep their accents (São Paulo, Łódź).
 
-If an arm shows a name in grey with a home town, that person is paused or hasn't sent a recent update. The post itself
-is fine.
+- **An amber pill** with an age ("15 h", "2 d") means the place is the last one that person's phone sent, that long
+  ago.
+- **A wooden arm** saying "Home · York", with a house, means that person is paused or hasn't sent an update for a
+  day: York is their home town, not where they are. There's no weather, time or distance on it.
+- **A status** ("Running late") replaces the place, over that person's own sky, darkened, with their local time.
+- **A spare arm** (fewer people than arms) shows the weather where the post is: its town, the date and time, the
+  weather and today's high and low. An admin can turn this off.
+- **"Offline 09:12"** in amber on the first arm means the post hasn't reached the family service since 09:12. The
+  places stay, as they're still the latest known; check your internet connection.
 
 ## Messages and status
 
 When someone posts a family message from the app, every arm shows it in turn for about 20 seconds, every couple of
-minutes, until it ends. A status (such as "On holiday 🌴") stays on that person's own arm instead of their town. A new
+minutes, until it ends. With several, "1 of 2" says which. A status (such as "On holiday 🌴") stays on that person's own arm instead of their town. A new
 message arrives within 10 minutes, or at once if you press the button for two seconds.
 
 ## Sharing the arms
