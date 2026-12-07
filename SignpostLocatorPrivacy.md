@@ -114,6 +114,15 @@ requires it. Every connection between the app, the signposts and the service is 
 sharing choices at once, and takes you off every signpost. Uninstalling the app alone does not delete your account. If you
 can't use the app, email signpost-support@guido4pas.com from the address you sign in with.
 
+**Deleting some of your data, without deleting your account:**
+
+- **Your place:** tap **Pause sharing** on the Me tab. Your latest place is deleted at once.
+- **A status or family message:** tap **Clear** or **Delete** beside it. It leaves the app and the signposts at once;
+  the stored copy is erased when the table above says.
+- **This phone's sign-in and notification token:** tap **Sign out** on the Me tab.
+- **Anything else:** email signpost-support@guido4pas.com from the address you sign in with and say what you want
+  deleted.
+
 You can use the same address to ask for a copy of your data, correct it, or object to or restrict how it is used. In
 the UK we use your data to provide the service you ask for, with your consent for sharing your place, and security
 data for our legitimate interest in preventing abuse. You can complain to the Information Commissioner's Office at
