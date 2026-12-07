@@ -1,6 +1,6 @@
 # Signpost app: privacy policy
 
-Last updated: 5 December 2026
+Last updated: 7 December 2026
 
 This policy covers the **Signpost** app for iPhone and Android (listed in testing as Signpost Locator), the service it
 uses, and the family signposts it sets up. People who report through the OwnTracks app instead are covered by a
@@ -49,7 +49,9 @@ so nothing about you lingers in one.
   and sends only that town.
 - **Keep my signpost up to date (optional):** offered as the recommended choice when you set up sharing, and a switch
   on the home screen afterwards. If you choose it, the app checks the nearest town in the background a few times a
-  day. It sends an update only when your town has changed or your last update is about to expire. This
+  day, and on iPhone also when iOS tells it the phone has moved a long way (iOS works this out from the mobile
+  network; the app gets no route, only a chance to check). It sends an update only when your town has changed or
+  your last update is about to expire. This
   needs "Always" (iPhone) or "Allow all the time" (Android) location permission. You can turn it off in the app or in
   your phone's settings at any time.
 - **Choose a place myself:** you can pick a town by hand, with no location permission at all.
@@ -91,6 +93,8 @@ requires it. Every connection between the app, the signposts and the service is 
 ## Who can see what
 
 - **The signposts you chose** show your name, place, distance, time and weather there, and your messages.
+- **The people on those signposts, in the app**, see what the signpost shows, all at once, with when your phone last
+  updated.
 - **Your family's admins** manage the signposts and who appears on them, and see what the signposts show. If you are
   sharing but your phone sends nothing for a day, they get a notification saying so (not where you were), and
   another when updates start again. Pausing sends none.
