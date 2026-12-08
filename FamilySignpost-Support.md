@@ -12,7 +12,10 @@ if it has expired.
 Invitations work once, for 3 days. Ask an admin in your family to send you a new one from the app.
 
 **My arm says "Home" with my home town, not where I am.**
-You are paused, or no update has arrived for 24 hours. On the app's **Me** tab, tap **Share my town now**, or turn on
+You are paused, or that signpost isn't one you chose to be shown on. Check **Who can see me** on the app's **Me** tab.
+
+**My arm shows a town I've left.**
+It shows the last one your phone sent. On the app's **Me** tab, tap **Share my town now**, or turn on
 **Keep my signposts up to date**. On Android, check that battery optimisation isn't stopping the app; see
 [Phone setup](FamilySignpost-Phone-Setup).
 

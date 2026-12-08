@@ -15,7 +15,7 @@ without a post.
 1. **Your phone picks a town.** The Signpost app works out the nearest town on the phone itself. Your precise
    position never leaves the phone: only the town (or country) is sent.
 2. **The service keeps only the latest town.** Each update replaces the last, so there is no history of where you
-   have been. If no fresh update arrives for 24 hours, it is deleted, and your arm shows your home town instead.
+   have been. Your arm goes on showing it until the next update arrives, or until you pause.
 3. **The posts show ready-made text.** Each post asks the service for the lines to draw on its arms, at least every
    10 minutes, and redraws an arm only when its text changes.
 
@@ -25,8 +25,9 @@ You choose whether to share, which signposts may show you, and town or country l
 
 - **Name, town and distance**, in miles or kilometres as each household prefers.
 - **The local time and weather** where the person is.
-- **How fresh it is.** A recent update needs no mark. An older one carries its age in an amber pill ("15 h"). If
-  someone is paused, or nothing has come for a day, their arm turns to wood and says **Home**, with their home town.
+- **The last town sent.** A post shows it as it is, however old, and the home town typed in for someone until
+  their first update. If they pause or hide themselves from that post, their arm turns to wood and says **Home**,
+  with their home town. The app shows how old each update is.
 - **A spare arm** can show the weather where the post is.
 - **In the app:** every family has a signpost on the phone too, with everyone on it. Family viewers can follow it
   without sharing anything.

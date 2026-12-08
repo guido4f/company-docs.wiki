@@ -47,11 +47,11 @@ The central design rule is that **a precise position never leaves the phone**.
 3. It sends only the **town's ID** and when it was observed.
 
 The service turns the town ID into a name, then works out the distance and compass direction to each post for the
-display. It keeps one current place per person: each update overwrites the last, so there is no history to leak. A
-scheduled clean-up deletes any place that hasn't been refreshed for 24 hours, and pausing deletes it at once.
+display. It keeps one current place per person: each update overwrites the last, so there is no history to leak. That
+place stays until the next update replaces it, and pausing deletes it at once.
 
 **Background updates** use the phone's own background scheduler (WorkManager on Android, BGTaskScheduler on iPhone)
-every few hours. The app sends an update only if the town has changed or the last one is about to expire, which keeps
+every few hours. The app sends an update only if the town has changed or the last one is more than 12 hours old, which keeps
 both battery use and the data sent to a minimum.
 
 ## Families, roles and invitations

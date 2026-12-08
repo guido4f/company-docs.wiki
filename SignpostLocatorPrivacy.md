@@ -1,6 +1,6 @@
 # Signpost app: privacy policy
 
-Last updated: 7 December 2026
+Last updated: 8 December 2026
 
 This policy covers the **Signpost** app for iPhone and Android (listed in testing as Signpost Locator), the service it
 uses, and the family signposts it sets up. People who report through the OwnTracks app instead are covered by a
@@ -12,8 +12,8 @@ uses, and the family signposts it sets up. People who report through the OwnTrac
 
 - Your **precise position never leaves your phone.** The app picks the nearest town on the phone (a town or village
   of at least 1,000 people) and sends only that town (or just the country, if you choose).
-- The service keeps **only your latest update**, with **no history**. It is deleted after 24 hours without a fresh
-  one, or at once when you pause.
+- The service keeps **only your latest update**, with **no history**. It is kept, and shown on the signposts you
+  chose, until your next update replaces it, even if that is a long time. It is deleted at once when you pause.
 - Sharing is **off until you turn it on**, and you choose which signposts may show you.
 - Every family has a **family signpost** in the app, which everyone in the family can see, including family viewers.
   If you were already sharing when it arrived, you are on it: the app tells you, and you can take yourself off.
@@ -27,7 +27,7 @@ uses, and the family signposts it sets up. People who report through the OwnTrac
 | Email address | To send sign-in codes and find your account | Until you delete your account |
 | Nickname and the name shown on the signposts | To show in the app and on the signposts | Until you change it or delete your account |
 | Your home town (viewers: only if you give one) | Shown on your arm while you are paused or have no recent update, and used to measure distances on the family signpost when you have none | Until you change it or delete your account |
-| Your latest place: a town (or country) and when it was observed | To show on the signposts you chose | Replaced by your next update; deleted after 24 hours without one, or when you pause |
+| Your latest place: a town (or country) and when it was observed | To show on the signposts you chose | Until your next update replaces it; deleted when you pause or delete your account |
 | Your sharing choices (on or off, town or country, which signposts) and the version of this policy you agreed to | To show you only where you agreed | Until you change them or delete your account |
 | Your status and family messages: the text, emoji, your first name and when it shows | To show on your family's signposts | Deleted a day after it was sent, or when it ends if that is later |
 | Family membership and role (admin, family member or family viewer) | To run your family's signposts | Until you leave the family or delete your account |
@@ -55,7 +55,7 @@ so nothing about you lingers in one.
   switch on the app's Me tab afterwards. If you choose it, the app checks the nearest town in the background a few times a
   day, and on iPhone also when iOS tells it the phone has moved a long way (iOS works this out from the mobile
   network; the app gets no route, only a chance to check). It sends an update only when your town has changed or
-  your last update is about to expire. This
+  your last update is more than 12 hours old. This
   needs "Always" (iPhone) or "Allow all the time" (Android) location permission. You can turn it off in the app or in
   your phone's settings at any time.
 - **Choose a place myself:** you can pick a town by hand, with no location permission at all.
