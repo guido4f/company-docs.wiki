@@ -55,6 +55,11 @@ brightness, how long each turn lasts, when the screens switch off, the weather o
 **Removing someone:** on the **Family** tab, tap their name, then **Remove**. They come off every signpost and their
 place is deleted; if they use the app, they keep their account. A family always keeps at least one admin.
 
+**A tablet as a signpost:** sign a spare tablet in to the app (invite it as a viewer, so it isn't shown or sharing),
+open the **Signpost** tab and tap the full-screen button at the top. Everyone fits on one screen, the screen stays on
+and dims from 22:30 to 07:00, and it shows no update ages, like a post. It goes back to full screen if the app
+restarts. Tap the screen to leave. On an iPad the app runs at phone size for now.
+
 If the app says a setup code is out of date, the post has restarted and shows a new one: scan that.
 
 ## A post that was set up for you
