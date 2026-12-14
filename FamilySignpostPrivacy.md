@@ -41,10 +41,10 @@ places.
 - Nobody else. The service has no public pages, no sharing, no analytics and no adverts, and the data is never sold or
   passed to anyone.
 
-**Weather:** to show the local time and weather on an arm, the service asks the free weather service Open-Meteo for
-the weather at the centre of the town (or country) shown, rounded to about 10 km. It sends only that point: no
-names, no IDs, nothing about who is there. Each town is looked up at most every half hour, however many people
-are in it.
+**Weather:** to show the weather on an arm, the service asks MET Norway, the Norwegian Meteorological Institute's free
+weather service, for the forecast at the centre of the town (or country) shown, rounded to about 10 km. It sends only
+that point: no names, no IDs, nothing about who is there. It keeps each forecast and asks again at most every six
+hours for each 10 km square, however many people are in it.
 
 ## Your choices
 

@@ -1,6 +1,6 @@
 # Signpost app: privacy policy
 
-Last updated: 8 December 2026
+Last updated: 14 December 2026
 
 This policy covers the **Signpost** app for iPhone and Android (listed in testing as Signpost Locator), the service it
 uses, and the family signposts it sets up. People who report through the OwnTracks app instead are covered by a
@@ -25,6 +25,7 @@ uses, and the family signposts it sets up. People who report through the OwnTrac
 | Data | Why | How long it is kept |
 | --- | --- | --- |
 | Email address | To send sign-in codes and find your account | Until you delete your account |
+| When you confirmed you're 18 or over | The app is for adults only, and this records that you said so | Until you delete your account |
 | Nickname and the name shown on the signposts | To show in the app and on the signposts | Until you change it or delete your account |
 | Your home town (viewers: only if you give one) | Shown on your arm while you are paused or have no recent update, and used to measure distances on the family signpost when you have none | Until you change it or delete your account |
 | Your latest place: a town (or country) and when it was observed | To show on the signposts you chose | Until your next update replaces it; deleted when you pause or delete your account |
@@ -87,9 +88,13 @@ We share data only with companies that run the service for us:
 - **Google Workspace** delivers the sign-in emails, which contain your email address and the code.
 - **Google Firebase Cloud Messaging** delivers notifications (Android for now). One about a phone that has stopped
   updating contains a person's name on the signposts and a sentence such as "Nothing from Zoe's phone for a day";
-  never a place. One for a family message contains the sender's name and the message.
-- **Open-Meteo**, a weather service, receives the centre of each town shown, rounded to about 10 km, to look up its
-  weather. It receives nothing else: no names, no IDs, nothing about who is there.
+  never a place. One for a family message contains the sender's name and the message. While a phone or tablet shows a
+  signpost full screen, Firebase also keeps it signed up for that signpost's changes, under a code that names neither
+  the signpost nor the family, and sends it a silent message whenever what the signpost shows changes. The message
+  contains only that code; the app then asks our service for the signpost, as usual.
+- **MET Norway** (the Norwegian Meteorological Institute), a weather service, receives the centre of each town shown,
+  rounded to about 10 km, to look up its forecast, at most every six hours for each 10 km square. It receives nothing
+  else: no names, no IDs, nothing about who is there.
 
 Apple and Google handle downloading the app under their own privacy policies. We may also disclose data if the law
 requires it. Every connection between the app, the signposts and the service is encrypted (HTTPS).
@@ -135,7 +140,8 @@ protecting personal data to its standard.
 
 ## Children
 
-The app is intended for adults aged 18 and over.
+The app is for adults aged 18 and over. When you sign in, you confirm that you are 18 or over, and your account
+records when you did. Please invite only adults to your family.
 
 ## Changes
 

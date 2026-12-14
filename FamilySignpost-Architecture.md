@@ -20,7 +20,7 @@ flowchart LR
   end
   Post["Signpost<br/>(ESP32-S3, six screens)"]
   Mail["Google Workspace<br/>(sign-in emails)"]
-  Weather["Open-Meteo<br/>(weather)"]
+  Weather["MET Norway<br/>(weather)"]
 
   App -- "town ID, messages, settings (HTTPS)" --> API
   Post -- "asks for its arms (HTTPS)" --> API
@@ -73,6 +73,8 @@ Sign-in is by **email code**: no passwords to leak or reuse. Codes are six digit
 stored only as a one-way fingerprint. Attempts are rate-limited. A successful sign-in creates a session key, kept in
 the phone's secure storage (Keychain or Android Keystore), which expires after 90 days without use.
 
+Signpost is for adults: signing in, you confirm you're 18 or over, and the account notes when.
+
 ## The display: decided on the server
 
 Posts are deliberately simple. They never see accounts, coordinates or settings: each poll returns **ready-made
@@ -87,8 +89,13 @@ where the post stands (for a spare arm), the brightness and the layout.
   everyone goes round every arm, a turn at a time (30 minutes by default, set per post).
 - **Designs:** both sides, one side, alternating, or tall "beach hut" doors. Each arm's screen can be rotated in any of
   four orientations to match how it is mounted.
-- **Weather:** the service asks Open-Meteo for the weather at each town's centre, rounded to about 10 km, at most every
-  half hour per town however many people are there. Nothing identifying is sent.
+- **Weather:** the service asks MET Norway, the Norwegian Meteorological Institute, for the forecast at each town's
+  centre, rounded to about 10 km. It keeps each forecast and asks again only every six hours for each 10 km square,
+  however many people are there and however many posts show it. Nothing about anyone is sent.
+- **The app's picture of a signpost:** a tablet left showing a signpost full screen is told by a silent push (Firebase
+  Cloud Messaging, on Android) whenever what it shows changes, so it asks for the signpost only then, when something is
+  due to change, and once an hour for the weather. The push says only "something changed"; the tablet then asks for
+  the signpost as usual, signed in. Without pushes it asks as often as a post does.
 
 ## Messages
 
@@ -143,7 +150,8 @@ stored or logged. See [OwnTracks privacy](FamilySignpostPrivacy).
 ## Credits
 
 Place data from [GeoNames](https://www.geonames.org/), licensed under
-[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Weather from [Open-Meteo](https://open-meteo.com/). Emoji
+[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Weather based on data from
+[MET Norway](https://api.met.no/), licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Emoji
 artwork from Twemoji, licensed under
 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
 
