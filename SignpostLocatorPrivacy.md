@@ -1,6 +1,6 @@
 # Signpost app: privacy policy
 
-Last updated: 14 December 2026
+Last updated: 15 December 2026
 
 This policy covers the **Signpost** app for iPhone and Android (listed in testing as Signpost Locator), the service it
 uses, and the family signposts it sets up. People who report through the OwnTracks app instead are covered by a
@@ -31,7 +31,9 @@ uses, and the family signposts it sets up. People who report through the OwnTrac
 | Your latest place: a town (or country) and when it was observed | To show on the signposts you chose | Until your next update replaces it; deleted when you pause or delete your account |
 | Your sharing choices (on or off, town or country, which signposts) and the version of this policy you agreed to | To show you only where you agreed | Until you change them or delete your account |
 | Your status and family messages: the text, emoji, your first name and when it shows | To show on your family's signposts | Deleted a day after it was sent, or when it ends if that is later |
-| Family membership and role (admin, family member or family viewer) | To run your family's signposts | Until you leave the family or delete your account |
+| Family membership and role (admin, family member or family viewer), in each family or group you belong to | To run your family's signposts | Until you leave the family or delete your account |
+| Your family's plan: free, trial or paid, and its dates | To apply the plan's limits | Until the family is deleted |
+| Web displays your family's admins add: the name they give it, when it was added and last used, and a one-way fingerprint of the browser's key | To show the family signpost in that browser, and let admins see and remove it | Until an admin removes it, or 60 days after it was last used |
 | Invitations | To let someone join your family | They work once and expire after 3 days |
 | Your name and when you became able to see the family signpost | So everyone on it knows who can see it | Shown for 14 days; only the last five are kept; removed if you are removed or delete your account |
 | Sign-in code | To check that the email address is yours | Works once, for 10 minutes; stored only as a one-way fingerprint |
@@ -110,8 +112,15 @@ requires it. Every connection between the app, the signposts and the service is 
 - **Your family's admins** manage the signposts and who appears on them, and see what the signposts show and how
   fresh each person's update is. If you are sharing but your phone sends nothing for a day, they get a notification
   saying so (not where you were), and another when updates start again. Pausing sends none.
+- **Web displays.** Your family's admins can show the family signpost in a web browser, on a TV or a computer, by
+  typing into the app a code shown on that screen. It shows what the family signpost shows, as a signpost or a globe,
+  to anyone who can see that screen, with distances measured from the family's home town. Admins see the list of
+  web displays and can remove one at any time; one unused for 60 days is removed.
+- **The globe.** The family signpost can also be shown as a globe, in the app and on web displays, with a pin at each
+  person's town, or their home town while they are paused or not sharing.
 - **Nobody else.** The people who run the service do not routinely look at any family's data, and the data is never
-  sold or passed on.
+  sold or passed on. To run the service, its operators can see each family's name, its admins' email addresses, how
+  many people and screens it has, and its plan, but not where anyone is.
 
 ## Deleting your account and your rights
 
