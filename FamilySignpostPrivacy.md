@@ -35,7 +35,7 @@ places.
 - **The signposts** see only the ready-made text for their arms: name, town or country, distance and how fresh it
   is, plus the local time and weather there.
 - **Your family, in the Signpost app:** everyone in it, including family viewers (who see but are never shown), can
-  see the same on the family signpost. If you would rather your town weren't shown there, ask to be paused, or move to
+  see the same on the family signpost. Sharers are the exception: they're shown, but see no signposts. If you would rather your town weren't shown there, ask to be paused, or move to
   the Signpost app, where you choose which signposts may show you.
 - **The family administrator** can see the same records through an admin tool.
 - Nobody else. The service has no public pages, no sharing, no analytics and no adverts, and the data is never sold or

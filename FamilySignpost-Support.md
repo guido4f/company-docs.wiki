@@ -34,6 +34,10 @@ means and what the button does.
 The family signpost in the app (each person's town, time and weather there) and the family's messages. Not the posts
 at home. A viewer is never shown and shares nothing.
 
+**What is a sharer?**
+Someone on the family's signposts while they share their town, who doesn't see the signposts or the family's
+messages. To see them too, an admin can make them a family member.
+
 **How do I stop sharing, or delete my account?**
 On the app's **Me** tab, **Pause sharing** deletes your place at once, and **Delete my account** removes everything
 about you. See the [privacy policy](SignpostLocatorPrivacy).

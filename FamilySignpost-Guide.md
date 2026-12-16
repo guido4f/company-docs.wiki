@@ -30,12 +30,13 @@ Every family also has a **family signpost** that lives only in the app, named af
 without a post. Everyone in the family has an arm on it, except viewers, and it never runs out of arms. Distances on
 it are measured from whoever is looking. An arm shows someone's home town until they share with it.
 
-Each person has one of three roles, set by an admin:
+Each person has one of four roles, set by an admin. From least to most:
 
 | Role | What they can do |
 | --- | --- |
-| Family member | Be on the signposts once they choose to share, see them, set a status and send family messages |
+| Sharer | Be on the signposts while sharing their town, and set a status. Doesn't see the signposts or the family's messages |
 | Family viewer | See the family signpost and send family messages. Never shown, and nothing to share |
+| Family member | Be on the signposts once they choose to share, see them, set a status and send family messages |
 | Admin | Run the family: people, roles and signposts. Can share too |
 
 **Inviting people:** on the **Family** tab, tap **Invite**, type their name and choose their role and which posts may

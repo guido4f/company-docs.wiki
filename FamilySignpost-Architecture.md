@@ -58,7 +58,8 @@ both battery use and the data sent to a minimum.
 
 - **Families** own posts and people. Whoever starts the family, or sets up its first post, is its primary admin.
 - **Roles:** admins manage people, roles, posts and designs; family members control their own sharing; family viewers
-  see the family signpost and are never on one.
+  see the family signpost and are never on one; sharers are on the signposts but see none of them, nor the family's
+  messages (the service refuses them, not just the app).
 - **The family signpost** is made for every family and lives only in the app: an arm for everyone but its viewers, no
   limit and no turns, with distances worked out from whoever is looking.
 - **Invitations** are single-use links (also shown as QR codes) that expire after 3 days. A new admin joining a family
