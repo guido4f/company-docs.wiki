@@ -9,7 +9,7 @@ Everything you need to set up a signpost at home and keep it running.
 2. **Plug it in.** For two seconds every arm shows a coloured test pattern: a quick check that every screen works.
    A new post then shows **Set me up with the Signpost app** and a QR code.
 3. **Install the Signpost app** and tap **Start a family**, or sign in with your email address (you are sent a code).
-   Then tap **Set up a signpost** (once you have a family: **Add a signpost** on the **Family** tab) and scan the QR
+   Then tap **Set up a signpost** (once you have a family: **Add a signpost** on the **Family/Friends** tab) and scan the QR
    code on the post.
 4. **Wi-Fi:** the app talks to the post over Bluetooth and lists the networks it can see. Tap yours and type its
    password (the eye button shows what you typed). If it's wrong, the app asks again. The password goes straight to
@@ -39,21 +39,21 @@ Each person has one of four roles, set by an admin. From least to most:
 | Family member | Be on the signposts once they choose to share, see them, set a status and send family messages |
 | Admin | Run the family: people, roles and signposts. Can share too |
 
-**Inviting people:** on the **Family** tab, tap **Invite**, type their name and choose their role and which posts may
+**Inviting people:** on the **Family/Friends** tab, tap **Invite**, type their name and choose their role and which posts may
 show them. Then **Send the invitation** by message, **Show a QR code** if they're with you (they scan it with **Join my
 family** in the app, or with their phone's camera), or **Share just the code**. An invitation works once, for 3 days.
 
-**Looking after it:** the top of the **Family** tab lists anything that needs attention, such as a quiet phone, a post
+**Looking after it:** the top of the **Family/Friends** tab lists anything that needs attention, such as a quiet phone, a post
 that's offline or an invitation about to end, each with its fix.
 
-**Changing who's on a post:** tap the post on the **Family** tab. Tap an arm to change who's on it, or choose **By
+**Changing who's on a post:** tap the post on the **Family/Friends** tab. Tap an arm to change who's on it, or choose **By
 direction**, **By distance** or **My order** (where you can put people on, take them off and drag them: the first is
 arm 1). With more people than arms, some share an arm and take turns.
 
 **A post's settings** are on the same page: its name and town, miles or kilometres, time zone, night dimming and
 brightness, how long each turn lasts, when the screens switch off, the weather on a spare arm, and its design.
 
-**Removing someone:** on the **Family** tab, tap their name, then **Remove**. They come off every signpost and their
+**Removing someone:** on the **Family/Friends** tab, tap their name, then **Remove**. They come off every signpost and their
 place is deleted; if they use the app, they keep their account. A family always keeps at least one admin.
 
 **A tablet as a signpost:** sign a spare tablet in to the app (invite it as a viewer, so it isn't shown or sharing),
