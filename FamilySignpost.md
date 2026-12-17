@@ -26,8 +26,8 @@ You choose whether to share, which signposts may show you, and town or country l
 - **Name, town and distance**, in miles or kilometres as each household prefers.
 - **The local time and weather** where the person is.
 - **The last town sent.** A post shows it as it is, however old, and the home town typed in for someone until
-  their first update. If they pause or hide themselves from that post, their arm turns to wood and says **Home**,
-  with their home town. The app shows how old each update is.
+  their first update. If they pause or hide themselves from that post, their arm says **Home**, with their home
+  town and its weather. The app shows how old each update is.
 - **A spare arm** can show the weather where the post is.
 - **In the app:** every family has a signpost on the phone too, with everyone on it. Family viewers can follow it
   without sharing anything.

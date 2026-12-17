@@ -113,8 +113,8 @@ state to state ("Springfield, IL"). The arms have no room for the country, but t
 
 - **A place** is the last one that person's phone sent, however long ago. Until the first one, it's the home town
   typed in for them. The app shows how old each update is.
-- **A wooden arm** saying "Home · York", with a house, means that person has paused, or chosen not to be shown on
-  this post: York is their home town, not where they are. There's no weather, time or distance on it.
+- **"Home · York"**, with a house, means that person has paused, or chosen not to be shown on this post: York is their
+  home town, not where they are. The arm shows York's weather and time, but no distance.
 - **A status** ("Running late") replaces the place, over that person's own sky, darkened, with their local time.
 - **A spare arm** (fewer people than arms) shows the weather where the post is: its town, the date and time, the
   weather and today's high and low. An admin can turn this off.
