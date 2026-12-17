@@ -139,6 +139,9 @@ number a day.
   stored keys (workload identity federation).
 - **Logs:** an allow-list decides what may be logged: request type, status and timing. Places, emails, codes and
   messages are never logged. Logs are kept for up to 30 days, and no backups are made.
+- **Fewer, smaller requests:** when the app comes back to the front, or is pulled to refresh, it asks for
+  everything on screen in one request. The service answers it from one read of each record, made in parallel, and
+  compresses replies (gzip) for clients that accept it. Older apps, and the posts, ask as before.
 - **Testing and release:** every change runs automated tests and static checks before it can deploy. The app is
   built and published to the app stores by CI; the posts' firmware is built and signed separately.
 
