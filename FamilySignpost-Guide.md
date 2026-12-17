@@ -61,6 +61,13 @@ open the **Signpost** tab and tap the full-screen button at the top. Everyone fi
 and dims from 22:30 to 07:00, and it shows no update ages, like a post. It goes back to full screen if the app
 restarts. Tap the screen to leave. On an iPad the app runs at phone size for now.
 
+**Someone's week ahead:** on the **Signpost** tab, tap a person to see their place, local time and weather, and the
+week's forecast there: each day's weather, high and low, and rain. It's for wherever the signpost shows them, so there's
+none while it shows their home town. Forecasts are from MET Norway.
+
+**The globe:** in full screen and as a screen saver the family can be shown on a globe. It's lit as the Earth is at that
+moment: where it's night it's dark, with the cities' lights, so you can see at a glance who is probably asleep.
+
 If the app says a setup code is out of date, the post has restarted and shows a new one: scan that.
 
 ## A post that was set up for you
@@ -101,7 +108,8 @@ Each arm shows the name, the place, the distance, and the local time and tempera
 a picture of their weather for the current hour: a blue sky with the sun, a night sky with the moon and stars, rain,
 cloud, fog, snow, or a stormy sky with lightning. During a thunderstorm the arm flashes now and then, but not while the
 post is dimmed for the night. People shown at country level get the time only, as one country can have many kinds of
-weather. Place names keep their accents (São Paulo, Łódź).
+weather. Place names keep their accents (São Paulo, Łódź), and US towns have their state, as town names repeat from
+state to state ("Springfield, IL"). The arms have no room for the country, but the app and the globe show it.
 
 - **A place** is the last one that person's phone sent, however long ago. Until the first one, it's the home town
   typed in for them. The app shows how old each update is.
