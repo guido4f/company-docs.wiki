@@ -10,8 +10,9 @@ to do that.
 ## What is collected
 
 When your phone reports, it sends its position (latitude and longitude) and the time. The service immediately
-snaps the position to the nearest town or village of at least 1,000 people (or to a country, if you've chosen
-country level) and **discards the coordinates**. They are never stored, never written to logs and never sent to a signpost.
+snaps the position to the nearest town or village of at least 1,000 people (or the size you chose: villages of any
+size, or only towns of at least 5,000 people), or to a country if you've chosen country level, and **discards the
+coordinates**. They are never stored, never written to logs and never sent to a signpost.
 
 ## What is stored
 
@@ -20,7 +21,7 @@ For each person, one record holding:
 - the name shown on the arms and your home town;
 - the town or country you were last in, and when;
 - roughly when your phone last reported (to the hour, to show how fresh your place is);
-- your privacy choices (town or country level, any delay, paused or not);
+- your privacy choices (town or country level, the size of town, any delay, paused or not);
 - a one-way fingerprint of your personal password, never the password itself.
 
 Each report **replaces** the last. There is **no location history**: the service cannot say where you were yesterday.

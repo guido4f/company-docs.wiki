@@ -28,7 +28,7 @@ Invitations work once, for 3 days. If yours has expired, ask for a new one: an a
   asks for when you press **Start sharing**. Choose **Only when I tap Share** if you'd rather not.
 
 Signposts show your last town until a newer one arrives or you pause. The app shows how old it is. If your phone
-has gone quiet, the **Me** tab says how to fix it, and on Android you get a notification after 13 hours (if you allow
+has gone quiet, the **Me** tab says how to fix it, and you get a notification after 13 hours (if you allow
 notifications).
 
 To help background updates on **Android**, set Settings > Apps > Signpost > Battery to **Unrestricted**. On Samsung,

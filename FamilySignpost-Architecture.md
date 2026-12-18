@@ -41,7 +41,9 @@ flowchart LR
 The central design rule is that **a precise position never leaves the phone**.
 
 1. The app carries a compact index of towns and countries, built from [GeoNames](https://www.geonames.org/) data:
-   every town and village of at least 1,000 people (cities1000), plus any in `data/extra-places.yaml`.
+   every town and village of at least 1,000 people (cities1000), plus any in `data/extra-places.yaml`, and for the
+   UK and Ireland every smaller village and hamlet too, used only for people who choose places of any size.
+   Someone can instead choose towns of at least 5,000 people.
 2. When it shares, the app asks the phone for an approximate position and snaps it to the nearest town in that index,
    or to the country if you chose country level.
 3. It sends only the **town's ID** and when it was observed.

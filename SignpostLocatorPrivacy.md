@@ -1,6 +1,6 @@
 # Signpost app: privacy policy
 
-Last updated: 15 December 2026
+Last updated: 18 December 2026
 
 This policy covers the **Signpost** app for iPhone and Android (listed in testing as Signpost Locator), the service it
 uses, and the family signposts it sets up. People who report through the OwnTracks app instead are covered by a
@@ -11,7 +11,8 @@ uses, and the family signposts it sets up. People who report through the OwnTrac
 ## The short version
 
 - Your **precise position never leaves your phone.** The app picks the nearest town on the phone (a town or village
-  of at least 1,000 people) and sends only that town (or just the country, if you choose).
+  of at least 1,000 people, unless you choose villages of any size or only towns of 5,000 or more) and sends only
+  that place (or just the country, if you choose).
 - The service keeps **only your latest update**, with **no history**. It is kept, and shown on the signposts you
   chose, until your next update replaces it, even if that is a long time. It is deleted at once when you pause.
 - Sharing is **off until you turn it on**, and you choose which signposts may show you.
@@ -38,9 +39,12 @@ uses, and the family signposts it sets up. People who report through the OwnTrac
 | Your name and when you became able to see the family signpost | So everyone on it knows who can see it | Shown for 14 days; only the last five are kept; removed if you are removed or delete your account |
 | Sign-in code | To check that the email address is yours | Works once, for 10 minutes; stored only as a one-way fingerprint |
 | Session: created, last used and expiry times | To keep your phone signed in | Until you sign out; otherwise it expires after 90 days without use |
-| A notification token for each Android phone that allows the app's notifications | To tell you when your own phone has stopped updating, to tell admins when someone's has (and when it starts again), and to bring you family messages if you ask | Until you sign out on that phone, it stops working, or you delete your account |
+| A notification token for each phone that allows the app's notifications | To tell you when your own phone has stopped updating, to tell admins when someone's has (and when it starts again), and to bring you family messages if you ask | Until you sign out on that phone, it stops working, or you delete your account |
 | Whether you want family messages as notifications, and whether the app is set to update by itself | To send only what you asked for, and to tell you only if updates were expected | Until you change them or delete your account |
 | When you, and your family's admins, were last told you had stopped updating | So it is said only once | Until your next update or pause |
+| A report you make of a message or status: its text, its sender's first name, your first name and the family | So we can look at abuse and remove it ([terms of use](SignpostTerms)) | A year, even if you or the sender delete your account |
+| The people whose messages you hid, and the messages you reported | To keep them hidden for you | Until you show them again or delete your account; only your latest 50 reported messages are remembered |
+| Arrival alerts: whom you asked to hear about, and who asked about you (by first name), and whether you allow them | To send the alerts, and to show you who gets them | Until either of you stops them, or the account is deleted |
 | Internet (IP) address | To limit repeated sign-in attempts and run the service securely | In memory for limiting attempts; our hosting provider may also keep it in its request logs for a limited time |
 
 From your place, the service works out the distance and compass direction to each signpost, for the display. It
@@ -87,13 +91,15 @@ on and off: nothing about presence is stored or sent.
 We share data only with companies that run the service for us:
 
 - **Google Cloud** hosts the service and its database in London, UK.
-- **Google Workspace** delivers the sign-in emails, which contain your email address and the code.
-- **Google Firebase Cloud Messaging** delivers notifications (Android for now). One about a phone that has stopped
-  updating contains a person's name on the signposts and a sentence such as "Nothing from Zoe's phone for a day";
-  never a place. One for a family message contains the sender's name and the message. While a phone or tablet shows a
-  signpost full screen, Firebase also keeps it signed up for that signpost's changes, under a code that names neither
-  the signpost nor the family, and sends it a silent message whenever what the signpost shows changes. The message
-  contains only that code; the app then asks our service for the signpost, as usual.
+- **Google Workspace** delivers the sign-in emails, which contain your email address and the code, and emails us
+  when a message is first reported, with what the report holds (see above).
+- **Google Firebase Cloud Messaging** delivers notifications, to iPhones through Apple's push service. One about a phone
+  that has stopped updating contains a person's name on the signposts and a sentence such as "Nothing from Zoe's phone
+  for a day"; never a place. One for a family message contains the sender's name and the message. An arrival alert
+  contains the person's name and the place the signpost shows, such as "Zoe is now in Lyon". While an Android phone or
+  tablet shows a signpost full screen, Firebase also keeps it signed up for that signpost's changes, under a code that
+  names neither the signpost nor the family, and sends it a silent message whenever what the signpost shows changes. The
+  message contains only that code; the app then asks our service for the signpost, as usual.
 - **MET Norway** (the Norwegian Meteorological Institute), a weather service, receives the centre of each town shown,
   rounded to about 10 km, to look up its forecast, at most every six hours for each 10 km square. It receives nothing
   else: no names, no IDs, nothing about who is there.
@@ -118,6 +124,11 @@ requires it. Every connection between the app, the signposts and the service is 
   web displays and can remove one at any time; one unused for 60 days is removed.
 - **The globe.** The family signpost can also be shown as a globe, in the app and on web displays, with a pin at each
   person's town, or their home town while they are paused or not sharing.
+- **Arrival alerts.** Anyone who can see you on a signpost in the app can ask to be told when you arrive in a new town
+  or country, or get home. The alert shows your name and that place, as the signpost shows it, on their phone,
+  including its lock screen. The **Me** tab shows who gets them, and you can turn them off there.
+- **Reports** of a message or status are seen only by the people who run the service. The sender isn't told who
+  reported it, and family admins don't see reports. Hiding someone's messages is private too: they aren't told.
 - **Nobody else.** The people who run the service do not routinely look at any family's data, and the data is never
   sold or passed on. To run the service, its operators can see each family's name, its admins' email addresses, how
   many people and screens it has, and its plan, but not where anyone is.
