@@ -71,6 +71,10 @@ so nothing about you lingers in one.
 
 ## Camera and Bluetooth
 
+- **Invitation links.** On Android, the page an invitation link opens passes the invitation code to Google Play in the
+  install link, so the app can pick it up after installing. The code works once and expires after 3 days. The app asks
+  Google Play once, when it first starts, whether it was installed from an invitation, and keeps only that code on the
+  phone until it has been used.
 - The **camera** is used only to scan a QR code: an invitation, or the code a signpost shows during setup. Images are
   never stored or sent.
 - **Bluetooth** is used only while you set up a signpost, to give it your home Wi-Fi details directly. Your Wi-Fi
