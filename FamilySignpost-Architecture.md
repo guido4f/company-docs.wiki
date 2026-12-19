@@ -89,7 +89,9 @@ where the post stands (for a spare arm), the brightness and the layout.
   seconds for five minutes, so changes can be checked there and then. Each post adds a fixed delay of its own, up to a minute, so posts
   don't all ask at the same moment. Responses carry an ETag, so an unchanged display costs almost nothing.
 - **Arranging arms:** with no more people than arms, each person has an arm of their own. With more people than arms,
-  everyone goes round every arm, a turn at a time (30 minutes by default, set per post).
+  they take turns (30 minutes by default, set per post): whoever has waited longest goes next, someone who has moved to
+  a new town since they were last on goes to the front, and someone staying on keeps the same arm. The service keeps
+  when each person arrived in their current town for this.
 - **Designs:** both sides, one side, alternating, or tall "beach hut" doors. Each arm's screen can be rotated in any of
   four orientations to match how it is mounted.
 - **Weather:** the service asks MET Norway, the Norwegian Meteorological Institute, for the forecast at each town's
