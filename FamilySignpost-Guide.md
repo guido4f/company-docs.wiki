@@ -9,8 +9,8 @@ Everything you need to set up a signpost at home and keep it running.
 2. **Plug it in.** For two seconds every arm shows a coloured test pattern: a quick check that every screen works.
    A new post then shows **Set me up with the Signpost app** and a QR code.
 3. **Install the Signpost app** and tap **Start a family**, or sign in with your email address (you are sent a code).
-   Then tap **Set up a signpost** (once you have a family: **Add a signpost** on the **Family/Friends** tab) and scan the QR
-   code on the post.
+   Then tap **Set up a signpost** (once you have a family: **Add a signpost** on the **Family/Friends** tab) and scan
+   the QR code on the post.
 4. **Wi-Fi:** the app talks to the post over Bluetooth and lists the networks it can see. Tap yours and type its
    password (the eye button shows what you typed). If it's wrong, the app asks again. The password goes straight to
    the post, never to the service. The post needs a **2.4 GHz** network; most routers offer one alongside 5 GHz,
@@ -39,36 +39,95 @@ Each person has one of four roles, set by an admin. From least to most:
 | Family member | Be on the signposts once they choose to share, see them, set a status and send family messages |
 | Admin | Run the family: people, roles and signposts. Can share too |
 
-**Inviting people:** on the **Family/Friends** tab, tap **Invite**, type their name and choose their role and which posts may
-show them. Then **Send the invitation** by message, **Show a QR code** if they're with you (they scan it with **Join my
-family** in the app, or with their phone's camera), or **Share just the code**. An invitation works once, for 3 days.
+Everyone but a sharer can also send hearts, answer messages and set the family's countdown.
 
-**Looking after it:** the top of the **Family/Friends** tab lists anything that needs attention, such as a quiet phone, a post
-that's offline or an invitation about to end, each with its fix.
+**Inviting everyone at once:** on the **Family/Friends** tab, tap **Invite**. **Share one link with everyone** makes one
+link for the family's group chat, for family members or for family viewers: **Share the link**, or **Show its QR code**
+to people who are with you. It works for 7 days. Come back to **Invite** to share it again, make a new one or turn it
+off; either of those ends the old link, and anyone still waiting would have to ask again.
 
-**Changing who's on a post:** tap the post on the **Family/Friends** tab. Tap an arm to change who's on it, or choose **By
-direction**, **By distance** or **My order** (where you can put people on, take them off and drag them: the first is
-arm 1). With more people than arms, some share an arm and take turns.
+**Letting people in:** nobody is in with the link alone. Whoever opens it gives a name and a home town and asks to join.
+You get a notification, and a card at the top of the **Signpost** and **Family/Friends** tabs with the email address
+they signed in with. **Let in** makes them one of the family, sharing nothing until they choose to; everyone on the
+family signpost is told they can now see it. **Decline** means they can't ask again with that link. Anyone with the link
+can ask, under any name, so let in only people you know. A request nobody answers ends after 7 days, and 20 people can
+be waiting at once.
+
+**Inviting one person:** under **Invite**, choose **Invite one person**, type their name and choose which posts may show
+them. They will be a family member; **Other roles** has the rest. Then **Send the invitation** by message, **Show a QR
+code** if they're with you (they scan it with **Join my family** in the app, or with their phone's camera), or **Share
+just the code**. It works once, for 3 days, and they needn't be let in. This is also the only way to invite an admin or
+a sharer.
+
+**Looking after it:** the top of the **Family/Friends** tab lists anything that needs attention, such as a quiet phone,
+a post that's offline or an invitation about to end, each with its fix.
+
+**Changing who's on a post:** tap the post on the **Family/Friends** tab. Tap an arm to change who's on it, or choose
+**By direction**, **By distance** or **My order** (where you can put people on, take them off and drag them: the first
+is arm 1). With more people than arms, some share an arm and take turns.
 
 **A post's settings** are on the same page: its name and town, miles or kilometres, time zone, night dimming and
 brightness, how long each turn lasts, when the screens switch off, the weather on a spare arm, and its design.
 
-**Removing someone:** on the **Family/Friends** tab, tap their name, then **Remove**. They come off every signpost and their
-place is deleted; if they use the app, they keep their account. A family always keeps at least one admin.
+**Removing someone:** on the **Family/Friends** tab, tap their name, then **Remove**. They come off every signpost and
+their place is deleted; if they use the app, they keep their account. A family always keeps at least one admin.
 
 **A tablet as a signpost:** sign a spare tablet in to the app (invite it as a viewer, so it isn't shown or sharing),
-open the **Signpost** tab and tap the full-screen button at the top. Everyone fits on one screen, the screen stays on
-and dims from 22:30 to 07:00, and it shows no update ages, like a post. It goes back to full screen if the app
-restarts. Tap the screen to leave. On an iPad the app runs at phone size for now.
+open the **Signpost** tab and tap the full-screen button at the top. Everyone fits on one screen, the screen stays on,
+and it shows no update ages, like a post. It goes back to full screen if the app restarts. Tap the screen, then **Leave
+full screen**, to leave.
+
+**On a TV or a computer:** open the address the **Family/Friends** tab gives under **Web displays** in its browser, then
+tap **Add a web display** and type in the code it shows.
 
 **Someone's week ahead:** on the **Signpost** tab, tap a person to see their place, local time and weather, and the
 week's forecast there: each day's weather, high and low, and rain. It's for wherever the signpost shows them, so there's
 none while it shows their home town. Forecasts are from MET Norway.
 
+**Faces:** on the **Me** tab, **Name and home town** lets you choose an emoji and a colour for the badge beside your
+name in the app and on web displays; admins can choose for others. The posts at home don't show it.
+
+**Hearts:** tap someone on a signpost in the app, then **Send a heart**. They're told, unless they've turned **Hearts
+and replies** off on the **Me** tab, and it shows beside them for an hour. On the posts at home their arm shows the
+heart and who it's from for a quarter of an hour, at most once an hour, unless they have a status.
+
+**A countdown:** tap **Say something**, then **Count down to a day** ("Everyone home", 12 days). The family signpost,
+full screen and web displays show how many days are left; the posts at home don't. A family has one at a time. Whoever
+set it, or an admin, can change or clear it by tapping it, and it goes by itself the day after.
+
+**Moments:** now and then a card at the top of the family signpost points something out: two of you in the same town,
+snow where someone is, everyone home. Each phone works it out for itself from what's on the signpost. It never says
+anything about someone who has paused or whose phone has gone quiet. Close it and there's no other until tomorrow.
+
 **The globe:** in full screen and as a screen saver the family can be shown on a globe. It's lit as the Earth is at that
 moment: where it's night it's dark, with the cities' lights, so you can see at a glance who is probably asleep.
 
 If the app says a setup code is out of date, the post has restarted and shows a new one: scan that.
+
+## Rides
+
+Rides are new, and being switched on family by family. If yours has them, the **Me** tab says **Start a ride**; if not,
+you'll see nothing about them.
+
+A ride keeps a group together, cycling say, without anyone watching a screen. Everyone in the family but sharers can
+join, up to 20 people, and a family has one ride at a time.
+
+1. **Start it:** on the **Me** tab, tap **Start a ride**. Give it a name ("Dorset trip"), a last day (or none), and how
+   far from the group is too far: 300 m, 500 m or 1 km. People in the family who have **Family messages** on are told.
+2. **Join it:** the others tap **Join the ride** on the family signpost. The app first says what that means: your exact
+   position goes to the other riders' phones while you're in the ride, sealed so that only they can read it. Then the
+   phone asks for your location: allow it "While using the app", with precise location on.
+3. **Ride:** put the phone away. An Android phone keeps a notification showing, and an iPhone the blue location mark,
+   for as long as it's sharing your position. The phones speak up, over your music, when someone has dropped back, gone
+   another way or has no signal, and when they're back. With **Speak alerts** off, a notification says the same.
+4. **Stop:** **Pause** for 15 minutes, 30 minutes, an hour or until you're back (four hours at most), and your phone
+   stops sending your position at once. **Leave** takes you out. Whoever started the ride, or an admin, can end it for
+   everyone. It ends by itself after its last day, or once no phone in it has been in touch for three days.
+
+The ride's screen shows how far away each rider is and when their phone was last heard from. There's no map, and the
+rest of the family see only that there's a ride and who's in it. It uses more battery than usual: start with a full
+charge. A ride helps a group keep together, but it isn't a safety device: with no signal, or a flat phone, nobody can
+see you.
 
 ## A post that was set up for you
 
@@ -116,6 +175,7 @@ state to state ("Springfield, IL"). The arms have no room for the country, but t
 - **"Home · York"**, with a house, means that person has paused, or chosen not to be shown on this post: York is their
   home town, not where they are. The arm shows York's weather and time, but no distance.
 - **A status** ("Running late") replaces the place, over that person's own sky, darkened, with their local time.
+- **A heart and "from Robin"** replaces it for a quarter of an hour: Robin sent that person a heart from the app.
 - **A spare arm** (fewer people than arms) shows the weather where the post is: its town, the date and time, the
   weather and today's high and low. An admin can turn this off.
 - **"Offline 09:12"** in amber on the first arm means the post hasn't reached the family service since 09:12. The
@@ -124,8 +184,11 @@ state to state ("Springfield, IL"). The arms have no room for the country, but t
 ## Messages and status
 
 When someone posts a family message from the app, every arm shows it in turn for about 20 seconds, every couple of
-minutes, until it ends. With several, "1 of 2" says which. A status (such as "On holiday 🌴") stays on that person's own arm instead of their town. A new
-message arrives within 10 minutes, or at once if you press the button for two seconds.
+minutes, until it ends. With several, "1 of 2" says which. A status (such as "On holiday 🌴") stays on that person's own
+arm instead of their town. A new message arrives within 10 minutes, or at once if you press the button for two seconds.
+
+In the app, anyone who sees a message can answer it with one of five emoji, on the **Messages** tab. The posts don't
+show the answers.
 
 ## Sharing the arms
 
@@ -150,8 +213,8 @@ version doesn't start properly, the post goes back to the previous one by itself
 - **One screen blank or garbled:** unplug for ten seconds and plug back in. If it persists, ask your family's admin.
 - **New router or Wi-Fi password:** hold the button for 5 seconds and follow "A post that was set up for you".
 - **Moving the post to another family:** hold the button for 10 seconds, then set it up again from the app.
-- **A town looks wrong or old:** the post shows only what that person's phone last sent. See
-  [Phone setup](FamilySignpost-Phone-Setup).
+- **A town looks wrong or old:** the post shows only what that person's phone last sent. See [Phone
+  setup](FamilySignpost-Phone-Setup).
 
 More answers on the [Support](FamilySignpost-Support) page.
 

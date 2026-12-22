@@ -20,24 +20,30 @@ For each person, one record holding:
 
 - the name shown on the arms and your home town;
 - the town or country you were last in, and when;
-- roughly when your phone last reported (to the hour, to show how fresh your place is);
+- roughly when your phone last reported (to the hour, to show how fresh your place is), and when you arrived in that
+  town;
 - your privacy choices (town or country level, the size of town, any delay, paused or not);
-- a one-way fingerprint of your personal password, never the password itself.
+- a one-way fingerprint of your personal password, never the password itself;
+- any hearts someone in your family has sent you from the app: who from, by first name, and when. The last ten, for a
+  day at most. One shows on your arm for a quarter of an hour.
 
 Each report **replaces** the last. There is **no location history**: the service cannot say where you were yesterday.
 The one exception is the optional delay: while a new town is waiting to be shown, it is held (as a town, never as
 coordinates) until its time comes, then replaces the old one.
 
-An administration log records changes such as "person added" or "signpost paired", by ID only. It never contains
-places.
+An administration log records changes such as "person added" or "signpost paired", by ID, with the email address of
+whoever made them. It never contains places. If they delete their Signpost app account, their address in it is replaced
+by the words "deleted account" (the [app policy](SignpostLocatorPrivacy#deleting-your-account-and-your-rights) says
+where that may not reach).
 
 ## Who can see it
 
 - **The signposts** see only the ready-made text for their arms: name, town or country, distance and how fresh it
   is, plus the local time and weather there.
-- **Your family, in the Signpost app:** everyone in it, including family viewers (who see but are never shown), can
-  see the same on the family signpost. Sharers are the exception: they're shown, but see no signposts. If you would rather your town weren't shown there, ask to be paused, or move to
-  the Signpost app, where you choose which signposts may show you.
+- **Your family, in the Signpost app:** everyone in it, including family viewers (who see but are never shown), can see
+  the same on the family signpost. Sharers are the exception: they're shown, but see no signposts. If you would rather
+  your town weren't shown there, ask to be paused, or move to the Signpost app, where you choose which signposts may
+  show you.
 - **The family administrator** can see the same records through an admin tool.
 - Nobody else. The service has no public pages, no sharing, no analytics and no adverts, and the data is never sold or
   passed to anyone.
@@ -52,7 +58,8 @@ hours for each 10 km square, however many people are in it.
 - **Country level:** only the country is ever stored or shown.
 - **Delay:** a new place appears on the signposts only after a set number of hours.
 - **Pause:** your arm shows your home town until you resume.
-- **Removal:** ask an admin to remove you (in the app, or the admin page); your record is erased and you are taken off every arm.
+- **Removal:** ask an admin to remove you (in the app, or the admin page); your record is erased and you are taken off
+  every arm.
 
 ## Where it runs
 
