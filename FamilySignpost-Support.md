@@ -4,6 +4,13 @@
 
 ## Common questions
 
+**How do I get the app?**
+It is being tested, and isn't in the public app stores yet. See [Trying it](FamilySignpost#trying-it).
+
+**Can I be told when someone arrives?**
+Yes: tap them on a signpost in the app and choose under **Arrival alerts**. They can see who is told, and can turn it
+off. See the [guide](FamilySignpost-Guide).
+
 **I didn't get a sign-in code.**
 Check your spam or junk folder, and that the address is spelt correctly. Codes work for 10 minutes; ask for a new one if
 it has expired.

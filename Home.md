@@ -56,7 +56,7 @@ Plan multi-day cruises for sailing yachts, one sailing day at a time, from the w
 
 ### [Family Signpost](FamilySignpost)
 
-Wooden fingerposts whose arms show where family members are today: a name, a town and a distance, with the local weather and family messages. Set up and kept up to date with the free Signpost app.
+Wooden fingerposts whose arms show where family members are today: a name, a town and a distance, with the local weather and family messages. Set up and kept up to date with the Signpost app.
 
 - [Overview](FamilySignpost)
 - [Signpost guide](FamilySignpost-Guide)

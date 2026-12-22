@@ -1,58 +1,76 @@
 # Family Signpost
 
-**A wooden fingerpost whose arms point to the people you miss, and tell you where they are today.**
+**A signpost whose arms point to the people you miss, and tell you where they are today.**
 
-Each arm of the signpost carries a small screen showing one person's name, the town they are in (or just the country,
-if they prefer) and how far away that is, over a picture of the weather there. When someone travels, the sign follows
-them. Family members can also post short messages to the signposts, such as "Happy birthday 🎂" or "Running late".
+Each arm shows one person's name, the town they are in (or just the country, if they prefer), how far away that is, and
+the time and weather there. When someone travels, the sign follows them.
 
-It began as a family project: a post for each household, built for Christmas 2026. The free **Signpost** app for
-iPhone and Android sets up the posts, keeps them up to date and shows your family's signpost on your phone, with or
-without a post.
+The **Signpost** app for iPhone and Android puts your family's signpost on your phone. You don't need any other
+hardware. [Trying it](#trying-it) says how to get it.
 
-## How it works
+<p>
+  <img src="https://raw.githubusercontent.com/wiki/guido4f/company-docs/images/signpost-family.jpg" width="250" alt="The family signpost in the app: a made-up family, with each person's town, distance, time and weather">
+  <img src="https://raw.githubusercontent.com/wiki/guido4f/company-docs/images/signpost-shelf.jpg" width="250" alt="The signpost full screen on a spare tablet or phone">
+  <img src="https://raw.githubusercontent.com/wiki/guido4f/company-docs/images/signpost-globe.jpg" width="250" alt="The family on a globe, dark where it is night">
+</p>
 
-1. **Your phone picks a town.** The Signpost app works out the nearest town on the phone itself, and sends only that (or
-   just the country). The signposts and your family never get more. Your exact position leaves the phone only during a
-   [ride](#rides) you've joined, sealed for the other riders' phones.
-2. **The service keeps only the latest town.** Each update replaces the last, so there is no history of where you
-   have been. Your arm goes on showing it until the next update arrives, or until you pause.
-3. **The posts show ready-made text.** Each post asks the service for the lines to draw on its arms, at least every
-   10 minutes, and redraws an arm only when its text changes.
+## What you can do
 
-You choose whether to share, which signposts may show you, and town or country level. You can pause at any time.
+- **See where everyone is at a glance:** town, distance, local time and weather, and the week's forecast there.
+- **Say something:** put a status on your arm ("Running late"), send the family a message, answer one with an emoji,
+  or tap someone to send a heart.
+- **Hear when someone arrives:** ask to be told when they reach a new town or country, or get home. They can see who
+  is told, and can turn it off.
+- **Count down to a day,** such as everyone being home.
+- **Spot a moment:** the app points out when two of you are in the same town, or it's snowing where someone is.
+- **Stand it on a shelf or put it on a TV:** full screen on a spare tablet or phone, or in a web browser. It can be a
+  globe too.
+- **Bring everyone in with one link** for the family's group chat. Nobody is in until someone who runs the family lets
+  them in.
+- **Ride together:** on a cycling trip, say, phones speak up when someone drops back or goes another way. Rides are
+  new, and being switched on family by family.
 
-## What the arms show
+To look around first, tap **See an example** when you open the app. It shows a made-up family, needs no account, and
+nothing you do in it leaves the phone.
 
-- **Name, town and distance**, in miles or kilometres as each household prefers.
-- **The local time and weather** where the person is.
-- **The last town sent.** A post shows it as it is, however old, and the home town typed in for someone until
-  their first update. If they pause or hide themselves from that post, their arm says **Home**, with their home
-  town and its weather. The app shows how old each update is.
-- **A spare arm** can show the weather where the post is.
-- **In the app:** every family has a signpost on the phone too, with everyone on it, a face beside each name for those
-  who choose one, and a countdown to the next day that matters. It can fill a spare tablet's screen, or be a globe.
-  Family viewers can follow it without sharing anything. **See an example** in the app shows it all with a made-up
-  family, without signing in.
-- **Status and messages:** a short status on your own arm ("On holiday 🌴"), or a family message that every arm
-  shows in turn for a while.
-- **Hearts:** tap someone in the app to send them one. It shows on their arm for a quarter of an hour ("from Robin").
-- **Designs:** arms on both sides of the post, all on one side, or tall "beach hut" doors, chosen in the app.
-- **Night dimming:** the screens dim in the evening and brighten in the morning, on each household's schedule. With
-  the optional presence sensor, they also switch off when nobody has been near for a while.
+## Privacy and security in short
 
-## Rides
+- **Your family gets your nearest town, or only the country.** The app works it out on your phone. Your exact position
+  leaves the phone only during a ride you have joined, sealed so that only the other riders' phones can read it.
+- **No history.** Each update replaces the last, so there is no record of where you have been.
+- **Sharing is off until you turn it on,** and you choose which signposts may show you. Pause, and your place is deleted
+  at once.
+- **No adverts, no analytics, no tracking,** and your data is never sold.
+- **No passwords:** you sign in with a code sent to your email address.
+- **Connections are encrypted,** and the data is held in London.
+- **A signpost on a wall or a TV can be read by anyone who can see it,** visitors included.
+- **You can delete your account in the app** at any time.
 
-New, and being switched on family by family: **rides** keep a group together on a cycling trip, say, without anyone
-watching a screen. Each phone in the ride tells the others where it is, sealed so that only they can read it, and speaks
-up when someone has dropped back or gone another way. The [privacy policy](SignpostLocatorPrivacy#rides) says exactly
-what is sent and who can see it.
+The [privacy policy](SignpostLocatorPrivacy) says exactly what is collected, who sees it, how long it is kept and what
+stays after you delete your account. [How it's built](FamilySignpost-Architecture#security-and-operations) describes how
+it is kept secure. To tell us about a privacy or security concern, email signpost-support@guido4pas.com.
+
+## Trying it
+
+Signpost is being tested, and isn't in the public app stores yet. To try it, email signpost-support@guido4pas.com and
+say whether you have an iPhone or an Android phone. For Android, include the email address of the Google account your
+Play Store uses. We'll send you an invitation; on iPhone you install it with Apple's TestFlight app.
+
+You need to be 18 or over. Some of the newest things here, such as hearts, the family link and rides, may not have
+reached your phone yet.
+
+## The wooden signpost
+
+It began as a family project: a wooden fingerpost for each household, built for Christmas 2026. Each arm carries a small
+screen with one person's name, town and distance over a picture of the weather there, and family messages take their
+turn across every arm. When more people than arms share a post, they take turns. The screens dim in the evening.
 
 ## Pages
 
-- [Signpost guide](FamilySignpost-Guide): setting up a post, Wi-Fi, the button and what the screens mean
-- [Phone setup](FamilySignpost-Phone-Setup): joining from an invitation, sharing and keeping your arm up to date
+- [Signpost guide](FamilySignpost-Guide): using the app, and setting up a wooden post
+- [Phone setup](FamilySignpost-Phone-Setup): joining, sharing and keeping your arm up to date
 - [Privacy policy](SignpostLocatorPrivacy): exactly what is collected, kept and shared, and for how long
+- [Terms of use](SignpostTerms)
 - [Support](FamilySignpost-Support): common questions, and how to contact us
 - [How it's built](FamilySignpost-Architecture): the design of the app, the service and the posts
 - [Older phones: OwnTracks](FamilySignpostPrivacy): privacy for people who report through OwnTracks instead of the app

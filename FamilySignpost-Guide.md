@@ -91,6 +91,10 @@ name in the app and on web displays; admins can choose for others. The posts at 
 and replies** off on the **Me** tab, and it shows beside them for an hour. On the posts at home their arm shows the
 heart and who it's from for a quarter of an hour, at most once an hour, unless they have a status.
 
+**Arrival alerts:** tap someone on a signpost in the app and, under **Arrival alerts**, choose **New country** or
+**Every town** to get a notification when they arrive, or get home (**Every town** tells you at most every half hour).
+They can see who is told on their **Me** tab, and turn **Arrival alerts about me** off there.
+
 **A countdown:** tap **Say something**, then **Count down to a day** ("Everyone home", 12 days). The family signpost,
 full screen and web displays show how many days are left; the posts at home don't. A family has one at a time. Whoever
 set it, or an admin, can change or clear it by tapping it, and it goes by itself the day after.

@@ -12,7 +12,8 @@ needs no account, and nothing you do in it leaves the phone.
 
 1. Someone in your family sends you a **link**, or shows you its **QR code**. It's either the family's link for
    everyone, or an invitation just for you.
-2. Install the free **Signpost** app from the App Store or Google Play. If you have it already, update it.
+2. Install the **Signpost** app. While it is being tested it comes by invitation: see [Trying
+   it](FamilySignpost#trying-it). If you have it already, update it.
 3. Open the link on your phone, or tap **Join my family** in the app and scan the QR code (or paste the message, link
    or code you were sent). Sign in with your email address: you are sent a six-digit code.
 4. Give the name to show on the signposts, and pick your **home town** (shown while you aren't sharing).
