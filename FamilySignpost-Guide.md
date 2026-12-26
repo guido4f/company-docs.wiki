@@ -150,7 +150,7 @@ The setup network stays open for 10 minutes. If it times out, unplug the post an
 | --- | --- |
 | A quick tap | **Next person:** when more people than arms share the post, everyone moves along one arm, so someone who was waiting comes on. If the screens were off, a tap just turns them on |
 | 2 seconds, then release | The **diagnostics screen** for a minute: "All good", or what's wrong and what to do, then the Wi-Fi network and signal, the last update, the software version and the post's ID. The post also checks for news at once |
-| 5 seconds | Opens the **Wi-Fi setup network** again, for a new router or a changed password |
+| 5 seconds | **Changes the Wi-Fi**, for a new router or a changed password. The post shows a code: in the app, open its settings, tap **Change its Wi-Fi** and scan it. Hold for 5 seconds again to use a phone's browser instead (software before 0.4.2 goes straight to that) |
 | 10 seconds | **Factory reset:** forgets the Wi-Fi and the family, ready to be set up again from the app |
 
 ## What the screens mean
@@ -215,8 +215,10 @@ version doesn't start properly, the post goes back to the previous one by itself
 - **Nothing on any screen:** check the power lead and the plug. The test pattern should appear within a few seconds of
   power.
 - **One screen blank or garbled:** unplug for ten seconds and plug back in. If it persists, ask your family's admin.
-- **New router or Wi-Fi password:** hold the button for 5 seconds and follow "A post that was set up for you".
-- **Moving the post to another family:** hold the button for 10 seconds, then set it up again from the app.
+- **New router or Wi-Fi password:** in the app, open the post's settings and tap **Change its Wi-Fi**.
+- **Giving the post to someone else:** in the app, open its settings and tap **Remove this signpost**, and leave it
+  plugged in. Within about 10 minutes it forgets your family and your Wi-Fi and shows its setup code. If it's offline,
+  or its software is older than 0.4.2, hold the button for 10 seconds instead.
 - **A town looks wrong or old:** the post shows only what that person's phone last sent. See [Phone
   setup](FamilySignpost-Phone-Setup).
 

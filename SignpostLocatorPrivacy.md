@@ -1,6 +1,6 @@
 # Signpost app: privacy policy
 
-Last updated: 22 December 2026
+Last updated: 26 December 2026
 
 This policy covers the **Signpost** app for iPhone and Android (listed in testing as Signpost Locator), the service it
 uses, and the family signposts it sets up. People who report through the OwnTracks app instead are covered by a
@@ -51,7 +51,7 @@ uses, and the family signposts it sets up. People who report through the OwnTrac
 | Sign-in code | To check that the email address is yours | Works once, for 10 minutes; stored only as a one-way fingerprint |
 | Session: created, last used and expiry times | To keep your phone signed in | Until you sign out; otherwise it expires after 90 days without use |
 | A notification token for each phone that allows the app's notifications | To send the notifications listed [below](#who-receives-data) | Until you sign out on that phone, it stops working, or you delete your account |
-| Whether you want family messages, and hearts and replies, as notifications; when you were last told of a heart or reply; and whether the app is set to update by itself | To send only what you want, not more than one about hearts every five minutes, and to tell you only if updates were expected | Until you change them or delete your account |
+| Whether you want family messages, and hearts and replies, as notifications; when you were last told of a heart or reply; whether the app is set to update by itself, and on which kind of phone (iPhone or Android) | To send only what you want, not more than one about hearts every five minutes, and to tell you only if updates were expected | Until you change them or delete your account |
 | When you, and your family's admins, were last told you had stopped updating | So it is said only once | Until your next update or pause |
 | A report you make of a message, status or countdown: its text, its sender's first name, your first name and the family | So we can look at abuse and remove it ([terms of use](SignpostTerms)) | A year, even if you or the sender delete your account |
 | The people whose messages you hid, and the messages you reported | To keep them hidden for you | Until you show them again or delete your account; only your latest 50 reported messages are remembered |
@@ -148,7 +148,7 @@ We share data only with companies that run the service for us:
 - **Google Workspace** delivers the sign-in emails, which contain your email address and the code, and emails us
   when a message is first reported, with what the report holds (see above).
 - **Google Firebase Cloud Messaging** delivers notifications, to iPhones through Apple's push service. They say:
-  - that your own phone has stopped updating; or, to admins, someone's ("Nothing from Robin's phone for a day") and when
+  - that your own phone has stopped updating; or, to admins, someone's ("Nothing from Robin's phone for three days") and when
     it starts again: a name, never a place;
   - family messages, if you turn them on, and that someone has started a ride: the sender's name, and the message or
     the ride's name;
@@ -184,8 +184,9 @@ requires it. Every connection between the app, the signposts and the service is 
   them in. Admins see the name and home town they give, and the email address they signed in with.
 - **Riders:** see [Rides](#rides).
 - **Your family's admins** manage the signposts and who appears on them, and see what the signposts show and how
-  fresh each person's update is. If you are sharing but your phone sends nothing for a day, they get a notification
-  saying so (not where you were), and another when updates start again. Pausing sends none. They also see each other's
+  fresh each person's update is. They also see whether your phone updates by itself. If it's an Android that does, and
+  it sends nothing for three days, they get a notification saying so (not where you were), and another when updates
+  start again. They get the same if you turn on sharing and nothing arrives within a day. Pausing sends none. They also see each other's
   email addresses.
 - **Web displays.** Your family's admins can show the family signpost in a web browser, on a TV or a computer, by typing
   into the app a code shown on that screen. It shows what the family signpost shows, with faces and the countdown but no

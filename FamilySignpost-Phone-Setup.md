@@ -38,9 +38,16 @@ admin for a new one (**Family/Friends** tab, then **Invite**).
   asks for when you press **Start sharing**. To do without it, tap **Change** first and choose **Only when I tap
   Share**.
 
-Signposts show your last town until a newer one arrives or you pause. The app shows how old it is. If your phone
-has gone quiet, the **Me** tab says how to fix it, and you get a notification after 13 hours (if you allow
-notifications).
+Signposts show your last town until a newer one arrives or you pause. What a quiet phone means depends
+on the phone:
+
+- **Android** sends your town at least every 12 hours, even if you haven't moved. After a day of nothing the app shows
+  how old your town is, the **Me** tab says how to fix it, and you get a notification (if you allow them). After three
+  days your family's admins are told.
+- **iPhone** wakes the app when you move, so silence usually means you haven't been far, and nobody is told. After a
+  week, you alone get a notification asking you to open the app if you've been away. If location is no longer set to
+  **Always**, the **Me** tab says so when you open the app.
+- **Only when I tap Share:** nobody is told, however long it is. Admins see that your town isn't automatic.
 
 To help background updates on **Android**, set Settings > Apps > Signpost > Battery to **Unrestricted**. On Samsung,
 Xiaomi, OnePlus, Huawei and similar phones, also remove Signpost from any "sleeping apps" list.
